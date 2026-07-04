@@ -1,0 +1,986 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Four Bedrooms, Seven Options · Prepared for Stacy · JPAR Modern Real Estate</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#090c11;
+    --bg-alt:#0f131a;
+    --panel:#141a23;
+    --panel-hi:#182029;
+    --line: rgba(255,255,255,0.09);
+    --line-soft: rgba(255,255,255,0.055);
+    --text:#e9ecf1;
+    --text-dim:#8d97a6;
+    --text-faint:#5c6675;
+    --gold:#c9a461;
+    --gold-soft: rgba(201,164,97,0.13);
+    --gold-line: rgba(201,164,97,0.35);
+    --green:#77bd93;
+    --rust:#b8632f;
+    --rust-soft: rgba(184,99,47,0.14);
+    --maxw: 1080px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--text);
+    font-family:'Inter', -apple-system, sans-serif;
+    -webkit-font-smoothing:antialiased;
+    line-height:1.6;
+  }
+  ::selection{ background:var(--gold-soft); color:var(--gold); }
+
+  h1,h2,h3,h4{
+    font-family:'Fraunces', serif;
+    font-weight:600;
+    margin:0;
+    letter-spacing:-0.01em;
+  }
+  .mono{ font-family:'IBM Plex Mono', monospace; }
+  .eyebrow{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:11.5px;
+    letter-spacing:0.16em;
+    text-transform:uppercase;
+    color:var(--gold);
+    display:flex;
+    align-items:center;
+    gap:10px;
+  }
+  .eyebrow::before{
+    content:"";
+    width:22px; height:1px;
+    background:var(--gold-line);
+    display:inline-block;
+  }
+  a{ color:inherit; }
+
+  /* ---------- NAV ---------- */
+  .topnav{
+    position:sticky; top:0; z-index:50;
+    background:rgba(9,12,17,0.88);
+    backdrop-filter: blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .topnav-inner{
+    max-width:var(--maxw); margin:0 auto;
+    display:flex; align-items:center; justify-content:space-between;
+    padding:12px 24px;
+    gap:16px;
+  }
+  .brandmark{
+    display:flex; align-items:center; gap:10px;
+    font-family:'IBM Plex Mono', monospace;
+    font-size:12.5px; letter-spacing:0.06em;
+    color:var(--text-dim); white-space:nowrap;
+    flex:none;
+  }
+  .brandmark img{ height:26px; width:26px; object-fit:cover; border-radius:4px; flex:none; }
+  .brandmark b{ color:var(--text); font-weight:600; }
+  .navlinks{
+    display:flex; gap:0; overflow-x:auto; scrollbar-width:none;
+    font-family:'IBM Plex Mono', monospace;
+    font-size:11.5px; letter-spacing:0.04em;
+    flex:1;
+  }
+  .navlinks::-webkit-scrollbar{ display:none; }
+  .navlinks a{
+    text-decoration:none; color:var(--text-dim);
+    padding:8px 12px; white-space:nowrap;
+    border-bottom:2px solid transparent;
+    transition: color .15s ease, border-color .15s ease;
+  }
+  .navlinks a:hover, .navlinks a.active{ color:var(--gold); border-color:var(--gold); }
+  .pdf-link{
+    flex:none;
+    font-family:'IBM Plex Mono', monospace; font-size:11px; letter-spacing:0.05em;
+    color:var(--gold); text-decoration:none; white-space:nowrap;
+    border:1px solid var(--gold-line); padding:7px 12px;
+    transition: background .15s ease;
+  }
+  .pdf-link:hover{ background:var(--gold-soft); }
+
+  /* ---------- HERO ---------- */
+  .hero{
+    max-width:var(--maxw); margin:0 auto;
+    padding:88px 24px 56px;
+  }
+  .hero .eyebrow{ margin-bottom:22px; }
+  .hero h1{
+    font-size:clamp(38px, 6vw, 64px);
+    line-height:1.04;
+    color:var(--text);
+  }
+  .hero h1 em{
+    font-style:italic; color:var(--gold); font-weight:500;
+  }
+  .hero p.lede{
+    max-width:640px;
+    margin:22px 0 0;
+    color:var(--text-dim);
+    font-size:16.5px;
+  }
+  .hero-cta{
+    margin-top:20px;
+    display:inline-flex; align-items:center; gap:8px;
+    font-family:'IBM Plex Mono', monospace; font-size:12.5px;
+    color:var(--gold); text-decoration:none;
+    border-bottom:1px solid var(--gold-line);
+    padding-bottom:2px;
+  }
+  .stat-strip{
+    margin-top:48px;
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    border-top:1px solid var(--line);
+    border-left:1px solid var(--line);
+  }
+  .stat-strip .stat{
+    border-right:1px solid var(--line);
+    border-bottom:1px solid var(--line);
+    padding:20px 20px 22px;
+  }
+  .stat .num{
+    font-family:'Fraunces', serif;
+    font-size:30px; font-weight:600; color:var(--gold);
+    line-height:1;
+  }
+  .stat .lbl{
+    margin-top:8px;
+    font-family:'IBM Plex Mono', monospace;
+    font-size:10.5px; letter-spacing:0.08em; text-transform:uppercase;
+    color:var(--text-faint);
+  }
+
+  /* ---------- CONTENTS GRID ---------- */
+  .section-wrap{
+    max-width:var(--maxw); margin:0 auto; padding:0 24px;
+  }
+  .section-head{
+    padding:64px 0 28px;
+  }
+  .section-head h2{
+    font-size:28px; color:var(--text); margin-top:14px;
+  }
+  .section-head p{
+    color:var(--text-dim); max-width:620px; margin-top:10px; font-size:15px;
+  }
+  .contents-grid{
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap:1px;
+    background:var(--line);
+    border:1px solid var(--line);
+    margin-bottom:80px;
+  }
+  .contents-card{
+    background:var(--bg-alt);
+    padding:22px 20px;
+    text-decoration:none;
+    display:flex; flex-direction:column; gap:10px;
+    transition: background .18s ease;
+    position:relative;
+  }
+  .contents-card:hover{ background:var(--panel-hi); }
+  .contents-card .idx{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:11px; color:var(--gold); letter-spacing:0.08em;
+  }
+  .contents-card .addr{
+    font-family:'Fraunces', serif; font-size:18px; color:var(--text); font-weight:500;
+    line-height:1.25;
+  }
+  .contents-card .city{ font-size:12.5px; color:var(--text-dim); }
+  .contents-card .price{
+    margin-top:auto; padding-top:10px;
+    font-family:'IBM Plex Mono', monospace; font-size:15px; color:var(--gold);
+    border-top:1px solid var(--line-soft);
+  }
+  .contents-card .tag{
+    position:absolute; top:16px; right:16px;
+    font-family:'IBM Plex Mono', monospace; font-size:9.5px; letter-spacing:0.08em;
+    text-transform:uppercase; color:var(--rust);
+    background:var(--rust-soft); padding:3px 7px;
+  }
+
+  /* ---------- PROPERTY RECORD ---------- */
+  .property{
+    scroll-margin-top:64px;
+    border-top:1px solid var(--line);
+    padding:64px 0 24px;
+  }
+  .property.featured{
+    background: linear-gradient(180deg, rgba(201,164,97,0.05), transparent 60%);
+  }
+  .prop-head{
+    display:flex; justify-content:space-between; align-items:flex-start;
+    gap:24px; flex-wrap:wrap;
+  }
+  .prop-head .addr-block h3{
+    font-size:clamp(24px,3.4vw,34px); color:var(--text); margin-top:10px;
+  }
+  .prop-head .addr-block .city{
+    margin-top:6px; color:var(--text-dim); font-size:14.5px;
+  }
+  .prop-head .price-block{ text-align:right; }
+  .prop-head .price{
+    font-family:'Fraunces', serif; font-size:clamp(26px,3.6vw,36px);
+    color:var(--gold); font-weight:600; line-height:1;
+  }
+  .prop-head .status{
+    margin-top:8px;
+    font-family:'IBM Plex Mono', monospace; font-size:11px; color:var(--text-dim);
+    letter-spacing:0.04em;
+  }
+  .status .dot{
+    width:6px; height:6px; border-radius:50%; background:var(--green);
+    display:inline-block; margin-right:6px;
+  }
+
+  .stat-grid{
+    margin-top:32px;
+    display:grid;
+    grid-template-columns:repeat(6, 1fr);
+    border-top:1px solid var(--line);
+    border-left:1px solid var(--line);
+  }
+  .stat-grid .cell{
+    border-right:1px solid var(--line);
+    border-bottom:1px solid var(--line);
+    padding:14px 14px 15px;
+  }
+  .stat-grid .cell .v{
+    font-family:'IBM Plex Mono', monospace; font-size:15px; color:var(--text); font-weight:500;
+  }
+  .stat-grid .cell .k{
+    margin-top:5px;
+    font-family:'IBM Plex Mono', monospace; font-size:9.5px; letter-spacing:0.07em;
+    text-transform:uppercase; color:var(--text-faint);
+  }
+
+  .prop-body{
+    margin-top:32px;
+    display:grid;
+    grid-template-columns: 1.3fr 1fr;
+    gap:40px;
+  }
+  .prop-body p{ color:#c7cdd6; font-size:15px; margin:0 0 14px; }
+
+  .chip-list{ display:flex; flex-wrap:wrap; gap:8px; margin-top:4px; }
+  .chip{
+    font-family:'IBM Plex Mono', monospace; font-size:11px;
+    color:var(--text-dim); border:1px solid var(--line);
+    padding:5px 10px; letter-spacing:0.02em;
+  }
+
+  .detail-table{ width:100%; border-collapse:collapse; margin-top:4px;}
+  .detail-table tr{ border-bottom:1px solid var(--line-soft); }
+  .detail-table tr:last-child{ border-bottom:none; }
+  .detail-table td{ padding:8px 0; font-size:13.5px; vertical-align:top; }
+  .detail-table td:first-child{
+    color:var(--text-faint); width:38%;
+    font-family:'IBM Plex Mono', monospace; font-size:10.5px;
+    letter-spacing:0.05em; text-transform:uppercase; padding-top:10px;
+  }
+  .detail-table td:last-child{ color:var(--text); }
+
+  .side-label{
+    font-family:'IBM Plex Mono', monospace; font-size:10.5px; letter-spacing:0.09em;
+    text-transform:uppercase; color:var(--gold); margin-bottom:14px; display:block;
+  }
+
+  /* ---------- BIG PDF CTA ---------- */
+  .big-cta{
+    max-width:var(--maxw); margin:0 auto;
+    padding:56px 24px 72px;
+    text-align:center;
+    border-top:1px solid var(--line);
+  }
+  .big-cta p.kicker{
+    font-family:'IBM Plex Mono', monospace; font-size:11.5px; letter-spacing:0.12em;
+    text-transform:uppercase; color:var(--text-faint); margin:0 0 20px;
+  }
+  .big-cta-btn{
+    display:inline-flex; align-items:center; gap:10px;
+    font-family:'Fraunces', serif; font-weight:600; font-size:20px;
+    color:#0c0e11; background:var(--gold);
+    padding:20px 40px;
+    text-decoration:none;
+    transition: transform .15s ease, box-shadow .15s ease;
+    box-shadow: 0 0 0 1px var(--gold-line);
+  }
+  .big-cta-btn:hover{ transform:translateY(-2px); box-shadow:0 8px 24px rgba(201,164,97,0.25); }
+  .big-cta-btn span.arrow{ font-family:'Inter', sans-serif; font-size:20px; }
+
+  /* ---------- DISCLOSURES ---------- */
+  .disclosures{
+    margin-top:20px; margin-bottom:20px;
+  }
+  .disclosure-block{ padding:22px 0; border-bottom:1px solid var(--line-soft); }
+  .disclosure-block:last-child{ border-bottom:none; }
+  .disclosure-block h4{
+    font-family:'IBM Plex Mono', monospace; font-size:11.5px; letter-spacing:0.08em;
+    text-transform:uppercase; color:var(--gold); margin-bottom:10px; font-weight:600;
+  }
+  .disclosure-block p{ font-size:13px; color:#aab3bf; line-height:1.8; margin:0; }
+
+  /* ---------- FOOTER ---------- */
+  .footer{
+    border-top:1px solid var(--line);
+    margin-top:20px;
+    background:var(--bg-alt);
+  }
+  .footer-inner{
+    max-width:var(--maxw); margin:0 auto; padding:64px 24px 40px;
+  }
+  .agent-cta{
+    padding-bottom:36px; border-bottom:1px solid var(--line);
+    margin-bottom:36px;
+  }
+  .agent-cta h3{ font-size:26px; color:var(--text); margin-top:12px; max-width:520px; }
+  .agent-cta p{ color:var(--text-dim); max-width:560px; margin-top:14px; font-size:15px; }
+  .cta-row{ display:flex; gap:12px; margin-top:24px; flex-wrap:wrap; }
+  .cta-btn{
+    font-family:'IBM Plex Mono', monospace; font-size:12px; letter-spacing:0.04em;
+    text-decoration:none; padding:12px 20px;
+    background:var(--gold); color:#0c0e11; font-weight:600;
+  }
+  .cta-btn.ghost{
+    background:transparent; color:var(--gold); border:1px solid var(--gold-line);
+  }
+  .broker-card{
+    display:flex; align-items:center; gap:22px; flex-wrap:wrap;
+    padding-bottom:32px; border-bottom:1px solid var(--line);
+    margin-bottom:28px;
+  }
+  .broker-photo{
+    width:72px; height:72px; flex:none;
+    border-radius:50%;
+    object-fit:cover;
+    border:2px solid var(--gold-line);
+  }
+  .broker-name{ font-family:'Fraunces', serif; font-size:19px; color:var(--text); }
+  .broker-title{ font-size:13px; color:var(--text-dim); margin-top:3px; }
+  .broker-contact{ margin-top:8px; font-size:13px; color:var(--text-dim); font-family:'IBM Plex Mono', monospace; }
+  .broker-contact a{ color:var(--gold); text-decoration:none; }
+  .footer-logo{ height:52px; width:52px; object-fit:cover; border-radius:6px; margin-left:auto; }
+  .footer-note{
+    font-size:11.5px; color:var(--text-faint); line-height:1.85; max-width:780px;
+  }
+  .footer-note a{ color:var(--gold); text-decoration:none; }
+  .to-top{
+    display:inline-block; margin-top:24px; font-family:'IBM Plex Mono', monospace;
+    font-size:11px; letter-spacing:0.08em; color:var(--text-dim); text-decoration:none;
+    border:1px solid var(--line); padding:8px 14px;
+  }
+  .to-top:hover{ color:var(--gold); border-color:var(--gold-line); }
+
+  @media (max-width: 860px){
+    .stat-strip{ grid-template-columns:repeat(2,1fr); }
+    .contents-grid{ grid-template-columns:1fr; }
+    .stat-grid{ grid-template-columns:repeat(3,1fr); }
+    .prop-body{ grid-template-columns:1fr; }
+    .prop-head{ flex-direction:column; }
+    .prop-head .price-block{ text-align:left; }
+    .footer-logo{ margin-left:0; }
+    .navlinks{ display:none; }
+  }
+</style>
+</head>
+<body>
+
+<nav class="topnav">
+  <div class="topnav-inner">
+    <div class="brandmark">
+      <img src="data:image/jpeg;base64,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" alt="JPAR Modern Real Estate logo">
+      <span>JPAR <b>Modern Real Estate</b></span>
+    </div>
+    <div class="navlinks" id="navlinks">
+      <a href="#subject">Mulberry #254</a>
+      <a href="#buffalo">Buffalo Trl</a>
+      <a href="#cardinal">Cardinal Dr</a>
+      <a href="#mulberry280">Mulberry #280</a>
+      <a href="#grape">Grape St</a>
+      <a href="#thornton">Thornton Pkwy</a>
+      <a href="#austrian">Austrian Pine</a>
+      <a href="#disclosures">Disclosures</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <a class="pdf-link" href="https://cloudcma.com/pdf/29717a7c51c3d4cca85792b24d1eaa4b" target="_blank" rel="noopener">Full PDF ↗</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="eyebrow">Buyer Tour · Prepared for Stacy</div>
+  <h1>Four bedrooms,<br><em>seven</em> ways to get there.</h1>
+  <p class="lede">A close look at seven 4-bedroom, 2-bath mobile and manufactured homes across the Front Range — led by the Cloverleaf listing Stacy has her eye on, followed by the six-stop tour for context on condition, layout, and price.</p>
+  <a class="hero-cta" href="https://cloudcma.com/pdf/29717a7c51c3d4cca85792b24d1eaa4b" target="_blank" rel="noopener">View the full PDF tour sheet ↗</a>
+
+  <div class="stat-strip">
+    <div class="stat"><div class="num">7</div><div class="lbl">Homes profiled</div></div>
+    <div class="stat"><div class="num">$98K&ndash;165K</div><div class="lbl">Price range</div></div>
+    <div class="stat"><div class="num">1,456&ndash;2,016</div><div class="lbl">Sq ft range</div></div>
+    <div class="stat"><div class="num">4</div><div class="lbl">Counties spanned</div></div>
+  </div>
+</header>
+
+<div class="section-wrap">
+  <div class="section-head">
+    <div class="eyebrow">Contents</div>
+    <h2>Jump to any listing.</h2>
+    <p>Ordered with the Cloverleaf listing first, then the six-stop buyer tour in its original order.</p>
+  </div>
+
+  <div class="contents-grid">
+    <a class="contents-card" href="#subject">
+      <span class="tag">Not on tour</span>
+      <div class="idx">Featured</div>
+      <div class="addr">4412 E Mulberry St #254</div>
+      <div class="city">Fort Collins, CO · Cloverleaf</div>
+      <div class="price">$98,000</div>
+    </a>
+    <a class="contents-card" href="#buffalo">
+      <div class="idx">Stop 01</div>
+      <div class="addr">4212 Buffalo Trl #433</div>
+      <div class="city">Evans, CO · Cave Creek</div>
+      <div class="price">$135,000</div>
+    </a>
+    <a class="contents-card" href="#cardinal">
+      <div class="idx">Stop 02</div>
+      <div class="addr">729 Cardinal Dr</div>
+      <div class="city">Lafayette, CO · Arbordale Acres</div>
+      <div class="price">$125,000</div>
+    </a>
+    <a class="contents-card" href="#mulberry280">
+      <div class="idx">Stop 03</div>
+      <div class="addr">4412 E Mulberry St #280</div>
+      <div class="city">Fort Collins, CO · Cloverleaf</div>
+      <div class="price">$139,900</div>
+    </a>
+    <a class="contents-card" href="#grape">
+      <div class="idx">Stop 04</div>
+      <div class="addr">218 Grape St #29</div>
+      <div class="city">Hudson, CO · Willow Brook</div>
+      <div class="price">$155,000</div>
+    </a>
+    <a class="contents-card" href="#thornton">
+      <div class="idx">Stop 05</div>
+      <div class="addr">1500 W Thornton Pkwy #416</div>
+      <div class="city">Thornton, CO · Woodland Hills</div>
+      <div class="price">$165,000</div>
+    </a>
+    <a class="contents-card" href="#austrian">
+      <div class="idx">Stop 06</div>
+      <div class="addr">204 Austrian Pine Ln #119</div>
+      <div class="city">Loveland, CO · Alpine Vista Village</div>
+      <div class="price">$149,500</div>
+    </a>
+  </div>
+</div>
+
+<!-- ================= SUBJECT / FEATURED ================= -->
+<section class="property featured section-wrap" id="subject">
+  <div class="eyebrow">Featured &middot; Not part of original tour</div>
+  <div class="prop-head">
+    <div class="addr-block">
+      <h3>4412 E Mulberry Street #254</h3>
+      <div class="city">Fort Collins, CO 80524 &middot; Cloverleaf Community &middot; MLS #4094310</div>
+    </div>
+    <div class="price-block">
+      <div class="price">$98,000</div>
+      <div class="status"><span class="dot"></span>Active &middot; reduced $22,000 on 6/24/26</div>
+    </div>
+  </div>
+
+  <div class="stat-grid">
+    <div class="cell"><div class="v">4 / 2</div><div class="k">Bed / Bath</div></div>
+    <div class="cell"><div class="v">1,792</div><div class="k">Sq Ft</div></div>
+    <div class="cell"><div class="v">$54.69</div><div class="k">$ / Sq Ft</div></div>
+    <div class="cell"><div class="v">1999</div><div class="k">Year Built</div></div>
+    <div class="cell"><div class="v">266 days</div><div class="k">On Market</div></div>
+    <div class="cell"><div class="v">$1,295/mo</div><div class="k">Lot Lease</div></div>
+  </div>
+
+  <div class="prop-body">
+    <div>
+      <span class="side-label">Overview</span>
+      <p>Currently the most aggressively priced 4-bedroom in the group after two rounds of price cuts — down from an original $135,000 to $98,000. Vaulted ceilings and a primary suite with a soaker tub anchor the interior, with a covered deck, storage shed, and an EV charging spot outside. Central air and forced-air heat are both in place.</p>
+      <p>It's been listed since October, well longer than any of the six tour stops, which may leave room to negotiate on price or timeline.</p>
+    </div>
+    <div>
+      <span class="side-label">At a Glance</span>
+      <table class="detail-table">
+        <tr><td>County</td><td>Larimer</td></tr>
+        <tr><td>Community</td><td>Cloverleaf (land-lease)</td></tr>
+        <tr><td>Construction</td><td>Vinyl siding, composition roof</td></tr>
+        <tr><td>Heating / Cooling</td><td>Forced air / central air</td></tr>
+        <tr><td>Annual Taxes</td><td>$49 (2024)</td></tr>
+        <tr><td>HOA</td><td>None (monthly lot lease instead)</td></tr>
+        <tr><td>Schools</td><td>Timnath Elem &middot; Lesher Middle &middot; Fossil Ridge High</td></tr>
+        <tr><td>District</td><td>Poudre R-1</td></tr>
+        <tr><td>Listed By</td><td>Sarah Munoz &middot; Madison &amp; Company Properties</td></tr>
+      </table>
+      <span class="side-label" style="margin-top:22px;">Features</span>
+      <div class="chip-list">
+        <span class="chip">Vaulted ceilings</span>
+        <span class="chip">Primary suite / soaker tub</span>
+        <span class="chip">Walk-in closet</span>
+        <span class="chip">Covered deck</span>
+        <span class="chip">Storage shed</span>
+        <span class="chip">EV charging spot</span>
+        <span class="chip">Washer / dryer incl.</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= BUFFALO TRL ================= -->
+<section class="property section-wrap" id="buffalo">
+  <div class="eyebrow">Tour Stop 01 &middot; MLS #6807</div>
+  <div class="prop-head">
+    <div class="addr-block">
+      <h3>4212 Buffalo Trail #433</h3>
+      <div class="city">Evans, CO 80620 &middot; Cave Creek</div>
+    </div>
+    <div class="price-block">
+      <div class="price">$135,000</div>
+      <div class="status"><span class="dot"></span>Active &middot; listed 4/9/26 &middot; 70 days on market</div>
+    </div>
+  </div>
+
+  <div class="stat-grid">
+    <div class="cell"><div class="v">4 / 2</div><div class="k">Bed / Bath</div></div>
+    <div class="cell"><div class="v">1,568</div><div class="k">Sq Ft</div></div>
+    <div class="cell"><div class="v">$86.10</div><div class="k">$ / Sq Ft</div></div>
+    <div class="cell"><div class="v">2015</div><div class="k">Year Built</div></div>
+    <div class="cell"><div class="v">70 days</div><div class="k">On Market</div></div>
+    <div class="cell"><div class="v">$758/yr</div><div class="k">Taxes</div></div>
+  </div>
+
+  <div class="prop-body">
+    <div>
+      <span class="side-label">Overview</span>
+      <p>Built in 2015 and set at the back of the Cave Creek community for extra privacy, this Clayton-built home offers a straightforward open layout with a private primary bath. Residents get access to a community pool and fitness center, with a nearby park for outdoor time.</p>
+    </div>
+    <div>
+      <span class="side-label">At a Glance</span>
+      <table class="detail-table">
+        <tr><td>County</td><td>Weld</td></tr>
+        <tr><td>Builder</td><td>Clayton Homes</td></tr>
+        <tr><td>Construction</td><td>Vinyl siding, composition</td></tr>
+        <tr><td>Heating</td><td>Forced air</td></tr>
+        <tr><td>Lot</td><td>0.04 ac (1,742 sq ft)</td></tr>
+        <tr><td>Schools</td><td>Dos Rios Elem &middot; Brentwood Middle &middot; Greeley West High</td></tr>
+        <tr><td>District</td><td>Greeley 6</td></tr>
+        <tr><td>Courtesy</td><td>IRE07425</td></tr>
+      </table>
+      <span class="side-label" style="margin-top:22px;">Features</span>
+      <div class="chip-list">
+        <span class="chip">Gas range</span>
+        <span class="chip">Refrigerator / freezer</span>
+        <span class="chip">Fire alarm</span>
+        <span class="chip">Community pool</span>
+        <span class="chip">Fitness center</span>
+        <span class="chip">Storage structure</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CARDINAL DR ================= -->
+<section class="property section-wrap" id="cardinal">
+  <div class="eyebrow">Tour Stop 02 &middot; MLS #6906</div>
+  <div class="prop-head">
+    <div class="addr-block">
+      <h3>729 Cardinal Drive</h3>
+      <div class="city">Lafayette, CO 80026 &middot; Arbordale Acres</div>
+    </div>
+    <div class="price-block">
+      <div class="price">$125,000</div>
+      <div class="status"><span class="dot"></span>Active &middot; listed 6/26/26 &middot; 4 days on market</div>
+    </div>
+  </div>
+
+  <div class="stat-grid">
+    <div class="cell"><div class="v">4 / 2</div><div class="k">Bed / Bath</div></div>
+    <div class="cell"><div class="v">1,456</div><div class="k">Sq Ft</div></div>
+    <div class="cell"><div class="v">$85.85</div><div class="k">$ / Sq Ft</div></div>
+    <div class="cell"><div class="v">1999</div><div class="k">Year Built</div></div>
+    <div class="cell"><div class="v">4 days</div><div class="k">On Market</div></div>
+    <div class="cell"><div class="v">$651/yr</div><div class="k">Taxes</div></div>
+  </div>
+
+  <div class="prop-body">
+    <div>
+      <span class="side-label">Overview</span>
+      <p>A newly remodeled, move-in-ready home on a corner lot in Arbordale Acres. Cathedral ceilings, skylights, and a split-bedroom floor plan give it a brighter, more open feel than most homes in this price range — and at just 4 days on market, it's moving fast.</p>
+    </div>
+    <div>
+      <span class="side-label">At a Glance</span>
+      <table class="detail-table">
+        <tr><td>County</td><td>Boulder</td></tr>
+        <tr><td>Construction</td><td>Frame</td></tr>
+        <tr><td>Cooling</td><td>Central air</td></tr>
+        <tr><td>Lot</td><td>Corner lot, paved, sidewalks</td></tr>
+        <tr><td>Schools</td><td>Peak to Peak Elem &middot; Angevine Middle &middot; Centaurus High</td></tr>
+        <tr><td>District</td><td>Boulder Valley RE2</td></tr>
+        <tr><td>Courtesy</td><td>IRE0REVI</td></tr>
+      </table>
+      <span class="side-label" style="margin-top:22px;">Features</span>
+      <div class="chip-list">
+        <span class="chip">Cathedral ceilings</span>
+        <span class="chip">Skylights</span>
+        <span class="chip">Split bedroom plan</span>
+        <span class="chip">Washer / dryer</span>
+        <span class="chip">Bay window</span>
+        <span class="chip">Enclosed patio</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= MULBERRY 280 ================= -->
+<section class="property section-wrap" id="mulberry280">
+  <div class="eyebrow">Tour Stop 03 &middot; MLS #6832</div>
+  <div class="prop-head">
+    <div class="addr-block">
+      <h3>4412 E Mulberry Street #280</h3>
+      <div class="city">Fort Collins, CO 80524 &middot; Cloverleaf Community</div>
+    </div>
+    <div class="price-block">
+      <div class="price">$139,900</div>
+      <div class="status"><span class="dot"></span>Active &middot; listed 4/27/26 &middot; 54 days on market</div>
+    </div>
+  </div>
+
+  <div class="stat-grid">
+    <div class="cell"><div class="v">4 / 2</div><div class="k">Bed / Bath</div></div>
+    <div class="cell"><div class="v">2,016</div><div class="k">Sq Ft</div></div>
+    <div class="cell"><div class="v">$69.40</div><div class="k">$ / Sq Ft</div></div>
+    <div class="cell"><div class="v">1998</div><div class="k">Year Built</div></div>
+    <div class="cell"><div class="v">54 days</div><div class="k">On Market</div></div>
+    <div class="cell"><div class="v">$556/yr</div><div class="k">Taxes</div></div>
+  </div>
+
+  <div class="prop-body">
+    <div>
+      <span class="side-label">Overview</span>
+      <p>The other 4-bedroom currently for sale in the same Cloverleaf community as the featured listing above. Granite counters, a kitchen island, and both a living room and a separate family room give it more square footage to spread out in than any other home in this set. Cloverleaf's amenities — fitness center, playground, RV/boat storage, on-site management — apply here too.</p>
+    </div>
+    <div>
+      <span class="side-label">At a Glance</span>
+      <table class="detail-table">
+        <tr><td>County</td><td>Larimer</td></tr>
+        <tr><td>Builder</td><td>Redman</td></tr>
+        <tr><td>Construction</td><td>Frame</td></tr>
+        <tr><td>Heating</td><td>Forced air</td></tr>
+        <tr><td>Schools</td><td>Timnath Elem &middot; Lesher Middle &middot; Fossil Ridge High</td></tr>
+        <tr><td>District</td><td>Poudre</td></tr>
+        <tr><td>Courtesy</td><td>IREMTRRE</td></tr>
+      </table>
+      <span class="side-label" style="margin-top:22px;">Features</span>
+      <div class="chip-list">
+        <span class="chip">Granite counters</span>
+        <span class="chip">Kitchen island</span>
+        <span class="chip">Vaulted ceilings</span>
+        <span class="chip">Living + family room</span>
+        <span class="chip">Covered deck</span>
+        <span class="chip">Double oven</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= GRAPE ST ================= -->
+<section class="property section-wrap" id="grape">
+  <div class="eyebrow">Tour Stop 04 &middot; MLS #6670</div>
+  <div class="prop-head">
+    <div class="addr-block">
+      <h3>218 Grape Street #29</h3>
+      <div class="city">Hudson, CO 80642 &middot; Willow Brook</div>
+    </div>
+    <div class="price-block">
+      <div class="price">$155,000</div>
+      <div class="status"><span class="dot"></span>Active &middot; listed 1/4/26 &middot; 41 days on market</div>
+    </div>
+  </div>
+
+  <div class="stat-grid">
+    <div class="cell"><div class="v">4 / 2</div><div class="k">Bed / Bath</div></div>
+    <div class="cell"><div class="v">2,016</div><div class="k">Sq Ft</div></div>
+    <div class="cell"><div class="v">$76.89</div><div class="k">$ / Sq Ft</div></div>
+    <div class="cell"><div class="v">2012</div><div class="k">Year Built</div></div>
+    <div class="cell"><div class="v">41 days</div><div class="k">On Market</div></div>
+    <div class="cell"><div class="v">$766/yr</div><div class="k">Taxes</div></div>
+  </div>
+
+  <div class="prop-body">
+    <div>
+      <span class="side-label">Overview</span>
+      <p>A 2012 build with central air, a kitchen island, and a fenced corner lot. The listing leans on Hudson's growth story — new jobs, a planned speedway nearby — as much as on the house itself, so it's worth weighing the commute against that upside.</p>
+    </div>
+    <div>
+      <span class="side-label">At a Glance</span>
+      <table class="detail-table">
+        <tr><td>County</td><td>Weld</td></tr>
+        <tr><td>Builder</td><td>Clayton Homes</td></tr>
+        <tr><td>Construction</td><td>Frame, vinyl siding</td></tr>
+        <tr><td>Lot</td><td>0.07 ac (3,049 sq ft), corner</td></tr>
+        <tr><td>Schools</td><td>Hudson Elem &middot; Weld Central Jr-Sr</td></tr>
+        <tr><td>District</td><td>Weld RE-3J</td></tr>
+        <tr><td>Courtesy</td><td>LPT Network Realty LLC</td></tr>
+      </table>
+      <span class="side-label" style="margin-top:22px;">Features</span>
+      <div class="chip-list">
+        <span class="chip">Central air</span>
+        <span class="chip">Kitchen island</span>
+        <span class="chip">Eat-in kitchen</span>
+        <span class="chip">Fenced yard</span>
+        <span class="chip">Home office space</span>
+        <span class="chip">Cathedral ceilings</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= THORNTON PKWY ================= -->
+<section class="property section-wrap" id="thornton">
+  <div class="eyebrow">Tour Stop 05 &middot; MLS #6890</div>
+  <div class="prop-head">
+    <div class="addr-block">
+      <h3>1500 W Thornton Parkway #416</h3>
+      <div class="city">Thornton, CO 80260 &middot; Woodland Hills</div>
+    </div>
+    <div class="price-block">
+      <div class="price">$165,000</div>
+      <div class="status"><span class="dot"></span>Active &middot; listed 6/17/26 &middot; 6 days on market</div>
+    </div>
+  </div>
+
+  <div class="stat-grid">
+    <div class="cell"><div class="v">4 / 2</div><div class="k">Bed / Bath</div></div>
+    <div class="cell"><div class="v">1,680</div><div class="k">Sq Ft</div></div>
+    <div class="cell"><div class="v">$98.21</div><div class="k">$ / Sq Ft</div></div>
+    <div class="cell"><div class="v">1999</div><div class="k">Year Built</div></div>
+    <div class="cell"><div class="v">6 days</div><div class="k">On Market</div></div>
+    <div class="cell"><div class="v">$123/yr</div><div class="k">Taxes</div></div>
+  </div>
+
+  <div class="prop-body">
+    <div>
+      <span class="side-label">Overview</span>
+      <p>A fully remodeled home with new drywall, flooring, roof, and siding throughout — all paneling removed and replaced. It's a short walk to WaterWorld and backed by community pool, playground, and clubhouse access. The trade-off is the highest price per square foot of the group.</p>
+    </div>
+    <div>
+      <span class="side-label">At a Glance</span>
+      <table class="detail-table">
+        <tr><td>County</td><td>Adams</td></tr>
+        <tr><td>Construction</td><td>Composition</td></tr>
+        <tr><td>Cooling</td><td>Evaporative cooling</td></tr>
+        <tr><td>Parking</td><td>Carport</td></tr>
+        <tr><td>View</td><td>City</td></tr>
+        <tr><td>Courtesy</td><td>IREARMR1</td></tr>
+      </table>
+      <span class="side-label" style="margin-top:22px;">Features</span>
+      <div class="chip-list">
+        <span class="chip">Fully remodeled</span>
+        <span class="chip">New roof &amp; siding</span>
+        <span class="chip">Kitchen pantry</span>
+        <span class="chip">Two-tier counters</span>
+        <span class="chip">Community pool</span>
+        <span class="chip">Clubhouse</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= AUSTRIAN PINE ================= -->
+<section class="property section-wrap" id="austrian">
+  <div class="eyebrow">Tour Stop 06 &middot; MLS #6909</div>
+  <div class="prop-head">
+    <div class="addr-block">
+      <h3>204 Austrian Pine Lane #119</h3>
+      <div class="city">Loveland, CO 80538 &middot; Alpine Vista Village</div>
+    </div>
+    <div class="price-block">
+      <div class="price">$149,500</div>
+      <div class="status"><span class="dot"></span>Active &middot; listed 6/30/26 &middot; 1 day on market</div>
+    </div>
+  </div>
+
+  <div class="stat-grid">
+    <div class="cell"><div class="v">4 / 2</div><div class="k">Bed / Bath</div></div>
+    <div class="cell"><div class="v">1,710</div><div class="k">Sq Ft</div></div>
+    <div class="cell"><div class="v">$87.43</div><div class="k">$ / Sq Ft</div></div>
+    <div class="cell"><div class="v">1992</div><div class="k">Year Built</div></div>
+    <div class="cell"><div class="v">1 day</div><div class="k">On Market</div></div>
+    <div class="cell"><div class="v">$400/yr</div><div class="k">Taxes</div></div>
+  </div>
+
+  <div class="prop-body">
+    <div>
+      <span class="side-label">Overview</span>
+      <p>Completely remodeled top to bottom just before listing — new cabinetry, butcher block counters, flooring, fixtures, and a brand-new central air system. An oversized enclosed sunroom and peek-a-boo mountain views round it out. Listed only a day ago, so expect competition if it's a fit.</p>
+    </div>
+    <div>
+      <span class="side-label">At a Glance</span>
+      <table class="detail-table">
+        <tr><td>County</td><td>Larimer</td></tr>
+        <tr><td>Builder</td><td>Atlantic</td></tr>
+        <tr><td>Bath detail</td><td>1 full, 1 &frac34; bath</td></tr>
+        <tr><td>Lot</td><td>Cul-de-sac, level</td></tr>
+        <tr><td>Schools</td><td>Cottonwood Elem &middot; Erwin / Lucile Middle &middot; Loveland High</td></tr>
+        <tr><td>District</td><td>Thompson R2-J</td></tr>
+        <tr><td>Courtesy</td><td>IRE07873</td></tr>
+      </table>
+      <span class="side-label" style="margin-top:22px;">Features</span>
+      <div class="chip-list">
+        <span class="chip">Enclosed sunroom</span>
+        <span class="chip">New HVAC</span>
+        <span class="chip">Mountain views</span>
+        <span class="chip">Deck + fenced yard</span>
+        <span class="chip">Carport</span>
+        <span class="chip">Split bedroom plan</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= BIG PDF CTA ================= -->
+<div class="big-cta">
+  <p class="kicker">That's all seven, Stacy</p>
+  <a class="big-cta-btn" href="https://cloudcma.com/pdf/29717a7c51c3d4cca85792b24d1eaa4b" target="_blank" rel="noopener">
+    View the Full PDF Report <span class="arrow">↗</span>
+  </a>
+</div>
+
+<!-- ================= DISCLOSURES ================= -->
+<div class="section-wrap" id="disclosures">
+  <div class="section-head">
+    <div class="eyebrow">Legal &amp; Disclosures</div>
+    <h2>The fine print, in full.</h2>
+    <p>Standard disclosures from JPAR&reg; Modern Real Estate, provided in full for transparency.</p>
+  </div>
+
+  <div class="disclosures">
+
+    <div class="disclosure-block">
+      <h4>Prepared For &amp; Confidentiality</h4>
+      <p>This report has been prepared exclusively for Stacy by Zachary Springborn, Licensed Real Estate Broker &middot; JPAR&reg; Modern Real Estate &middot; 970-889-4925 &middot; zacharyspringborn@jpar.net &middot; CREC License #100103789. This report is intended solely for the named recipient. If you have received this report in error or are not the intended recipient, please disregard it and notify Zachary Springborn immediately. Unauthorized use, distribution, reproduction, or reliance upon this report by any person or entity other than the named recipient is strictly prohibited. This report is a confidential business communication prepared for the purpose of facilitating a contemplated real estate transaction.</p>
+    </div>
+
+    <div class="disclosure-block">
+      <h4>MLS Data &amp; Attribution</h4>
+      <p>Property data has been compiled from the IRES MLS (Information and Real Estate Services, LLC) and, where applicable, from METROLIST, INC., DBA RECOLORADO, and elevateMLS. All listings presented herein are attributed to their respective listing brokers of record as required by applicable MLS rules and regulations. Zachary Springborn and JPAR&reg; Modern Real Estate represent the buyer client(s) in any contemplated transaction, unless otherwise disclosed in writing. The listing broker's identity and contact information is available upon request and is displayed on the source MLS report pages linked herein.</p>
+    </div>
+
+    <div class="disclosure-block">
+      <h4>Reliability &amp; Verification</h4>
+      <p>Information presented in this report is deemed reliable but is not guaranteed and is subject to verification, errors, omissions, prior sale, or withdrawal without notice. Square footage, bedroom and bathroom counts, acreage, lot dimensions, zoning classifications, buildable envelope representations, view corridor descriptions, water rights, easements, mineral interests, and HOA information are approximate and/or marketing representations that must be independently verified through appropriate licensed professionals, government records, and physical inspection prior to any purchase decision.</p>
+    </div>
+
+    <div class="disclosure-block">
+      <h4>Not Legal, Financial, or Professional Advice</h4>
+      <p>This report is informational in nature and does not constitute legal, tax, financial, appraisal, surveying, engineering, environmental, or investment advice. Nothing in this report should be relied upon as a substitute for the advice of an appropriate licensed professional. Purchasers are strongly encouraged to conduct their own independent investigation, including but not limited to: structural and systems inspection, environmental assessment, title examination, survey, floodplain and wildfire hazard assessment, well and septic evaluation, insurance availability review, and consultation with legal and financial advisors prior to entering into any purchase contract.</p>
+    </div>
+
+    <div class="disclosure-block">
+      <h4>Wildfire &amp; Natural Hazard Disclosure</h4>
+      <p>Properties in the Estes Park corridor and Northern Colorado mountain communities may be located in areas designated as Wildland-Urban Interface (WUI) zones, which carry elevated wildfire risk. Buyers are advised to independently verify wildfire hazard designations, defensible space requirements, Colorado Division of Insurance requirements for homeowner's insurance in high-risk areas, and any mitigation requirements imposed by local jurisdictions, HOAs, or mortgage lenders prior to purchase. Floodplain data presented herein does not reflect Letters of Map Amendment (LOMA), Letters of Map Revision (LOMR), or other official flood map changes that may have been issued after the date of this report.</p>
+    </div>
+
+    <div class="disclosure-block">
+      <h4>Short-Term Rental Notice</h4>
+      <p>Regulations governing short-term rentals (STRs) vary significantly by municipality and jurisdiction in Larimer County and the Estes Park area. Buyers considering a property for short-term rental purposes are solely responsible for verifying applicable licensing requirements, occupancy restrictions, HOA prohibitions, and town or county ordinance compliance before purchase. Neither Zachary Springborn nor JPAR&reg; Modern Real Estate makes any representation regarding the availability or legality of short-term rental use at any specific property.</p>
+    </div>
+
+    <div class="disclosure-block">
+      <h4>Water, Well &amp; Septic Advisory</h4>
+      <p>Many properties in mountain and rural Larimer County communities are served by private wells and on-site septic systems rather than municipal water and sewer services. Buyers are advised to obtain independent well water tests (including flow rate, water quality, and potability), septic system inspections, and assessments of system age, capacity, and regulatory compliance. These systems represent significant ownership costs and responsibilities and must be thoroughly evaluated prior to purchase.</p>
+    </div>
+
+    <div class="disclosure-block">
+      <h4>IRES MLS Disclaimer</h4>
+      <p>MLS &copy; 2026 Information and Real Estate Services, LLC (IRES). Information source: Information and Real Estate Services, LLC. Provided for limited non-commercial use only under IRES Rules &middot; &copy; Copyright IRES. The information being provided is for the consumer's personal, non-commercial use and may not be used for any purpose other than to identify prospective properties the consumer may be interested in purchasing. Information deemed reliable but not guaranteed by the MLS.</p>
+    </div>
+
+    <div class="disclosure-block">
+      <h4>REcolorado / METROLIST IDX Disclaimer</h4>
+      <p>IDX. The content relating to real estate for sale in this report comes in part from the Internet Data eXchange (IDX) program of METROLIST, INC., DBA RECOLORADO&copy;. Real estate listings held by brokers other than JPAR&reg; Modern Real Estate are marked with the IDX Logo. This information is being provided for the consumers' personal, non-commercial use and may not be used for any other purpose. All information subject to change and should be independently verified. &copy; 2026 METROLIST, INC., DBA RECOLORADO&reg;.</p>
+    </div>
+
+    <div class="disclosure-block">
+      <h4>elevateMLS Disclaimer</h4>
+      <p>eMLS. The real estate listing information and related content displayed in this report is provided exclusively for consumers' personal, non-commercial use and may not be used for any purpose other than to identify prospective properties consumers may be interested in purchasing. This information and related content is deemed reliable but is not guaranteed accurate by elevateMLS. &copy; 2026 elevateMLS. All rights reserved.</p>
+    </div>
+
+    <div class="disclosure-block">
+      <h4>JPAR&reg; Franchise &amp; Equal Housing</h4>
+      <p>JPAR&reg; Modern Real Estate is a licensed real estate brokerage. Each JPAR&reg; office is independently owned and operated. JPAR Franchising LLC is an Equal Opportunity Employer and supports the Fair Housing Act. Equal Housing Opportunity. We are pledged to the letter and spirit of U.S. policy for the achievement of equal housing opportunity throughout the Nation. We encourage and support an affirmative advertising and marketing program in which there are no barriers to obtaining housing because of race, color, religion, sex, handicap, familial status, or national origin.</p>
+    </div>
+
+    <div class="disclosure-block">
+      <h4>Agency Disclosure</h4>
+      <p>Zachary Springborn represents Stacy as buyer's agent in any contemplated transaction. The listing broker of record for each property is identified on the applicable IRES or REcolorado source page. Zachary Springborn and JPAR&reg; Modern Real Estate have no affiliation with any listing broker or seller represented in this report.</p>
+    </div>
+
+  </div>
+</div>
+
+<footer class="footer" id="contact">
+  <div class="footer-inner">
+
+    <div class="agent-cta">
+      <span class="side-label">Your Agent</span>
+      <h3>Ready to see one of these in person, Stacy?</h3>
+      <p>This report covers everything currently on record for the seven 4-bedroom homes above. When you're ready, I can line up private showings, dig into the Cloverleaf lot-lease terms, or start the park-approval and financing questions together.</p>
+      <div class="cta-row">
+        <a class="cta-btn" href="sms:9708894925">Text Me About These Homes</a>
+        <a class="cta-btn ghost" href="mailto:zacharyspringborn@jpar.net">Email Me</a>
+      </div>
+    </div>
+
+    <div class="broker-card">
+      <img class="broker-photo" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAUDBAQEAwUEBAQFBQUGBwwIBwcHBw8LCwkMEQ8SEhEPERETFhwXExQaFRERGCEYGh0dHx8fExciJCIeJBweHx7/2wBDAQUFBQcGBw4ICA4eFBEUHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh7/wAARCAGkAaQDASIAAhEBAxEB/8QAHQAAAAcBAQEAAAAAAAAAAAAAAAIDBAUGBwEICf/EAEUQAAEDAgQCBwUFCAAFBAMBAAEAAgMEEQUSITEGQRMiMlFhcYEHkaGxwRQjM0JSCBUkYnLR4fAWQ4KS8SU0U6IXstKj/8QAGgEAAwEBAQEAAAAAAAAAAAAAAAECAwQFBv/EACgRAAICAgIBBAMAAwEBAAAAAAABAhEDIRIxBBMiQVEUMmEFQnEjwf/aAAwDAQACEQMRAD8A3CnJ6VTMchLG+SjIWAFPYza2q7ZY0jnUx5TzZTun8NW22pUG9xBuEg+dwOhSULByLI+tAOhRmV7b2Lgqsax/MlIyV5YLg6qvTJ5Fuq6phjuSLKn8SiGpjc22/MJCpx0Ngc1zgCqxU446WctvYX70caRN2x1w+6opq17LlzL6K9YXMXHVVPhprZnudobq20UYZchcUuzrXRLsmA0KJNOwa3Chq+vbEHXdYhZ/xJx7DhtSY5ZLeqcVYN0abPXRZSCRooCprY3ylrSCsjxD2p0gkIbUN18VM8J8RDFJQ9rrgnvVLE5MSyJGg01P0j7jmngw0PIu1HwZgfG13gp6GJthoqXjxXZp+VL4IiLC2gdlOG4cA22VTDGN7kcNHcq9OP0Q88n8kIcOBOyUiw9o/KpkMHchlaBsjhH6D1pENNhwcOyiR4cyMZi2wGq7xHxXw/gFHPU4liNPC2AOzAu1uN2jvdcgZRc3IC8j+1L2tYxjn78pqfEqqngJjqKZjHBtmtu4DTbTQi+thqq4KifUbPUXFfG3C3CcEP75xHopJg4xxRxOlkcBuQ1o28ToqfQe1ngfHrPgrHwU4e5sklXH0eUt32vptr4ry3guJYfxPiFSzFzVHEqaJhgrIH5Zi1rgCNdHXHf3qPxaploKqslp5DIyYlwaXXD4zfrC2gJ0dccwklWwu9HoPFfbPwRHi76LB6OqxSUaZ9IWP/pLtT7grZwbx7wVxI9lNHXNoq1xsaep6pDu6+y8V1VHG+dkheSJOs1x0DvEHv7x8FIw1tZBlhqnunjAygiwfl5a8/C/wWUoKf7I2hklDo9t47jOA4NO+GvxBtKYwC8ujeWsB2zEAht/EhPKZ8VRTsqKeWOaF4u2SN12n1XlOD2ncUx8PQ8NuqRWUL5BkqM5imex27TJycbBuZwJDRYWVm9nPFfE/AuKswjE8K6BrYy+aimcWh8RGdpa7bMBezhofFcmTwIy3HR1w86S1I9FlrSiliiDxlwbPgceNf8AEFFR0rwdauToS1ze0wh27m8wLqIo/aBwxWyltBirK1obmdJBG57WjvJA0C8+fjzg6o7oZ4yV2WtzQ4ZSE1mYYjlHZJRIayOaITRyNexwBa5puCDsQiTzh7SL6rLaZtXJFu4cIyN5q3UurQqBwnVteQ2+o5K+0TrtC9XDuKZ4+dcZNDoIy4F1bnOBcdsuopSYITcEQbpU6rgbqpKOtCMgF3khAzi4V0hFcbKiQjjqndOeqFHyO1TykN2hEQkPAuooRk2SBcKC4SmgOFAIEoXsmSAoLiCBmYRbp2zkmUThdO2OGi75HIgSplObFO5iAo+qeLpQHIQlltzUfWVIa06o1XLYHVVfHcREbHdaysgacSYo1jHdZVLDMS6XEMucnrd6iuJ8ZLi4Byi+Eah0uJZidLrObLij0RwU7NGPJXSAWYSqNwK68TfJXmI2jK4pI6kVXjAlkTnNNjZeZfaXWVLsUeM5yhekuNqljYn5jyXmD2i1A/eMrRrc6J41sU+iptdmkBdqbrdfZHlMERsL6LBGEgjzW7+x6KQ08RINtF2QOaR6AwMjoW27lPQqBwMWhbfuU9DayUuy0OW7IyQkqIYYy+R4a0blU3HePsOkrosDwLE6IV01+lrJXNdBRMGhc6xs552azTXU2A1irGW7EsWwvDMn7xxGkpDJ2BNKGl/kDqfRVf2gcf4TgHBtfjNBiFFVTwtDYY2ygkyG+UEb8ifRZ57QcLoMPmjxmnqZax1O8mXEJ5jJLI577Z3PbbqtDHANbYDPosT9t3G1bxVW0rZi2KOkjMcMn/MeCb5nHfw8vNOSUFYRTkytcbcTV2LkzYtWS1dS90LYQScsAN3lwINr6EWN75nHcKlgtDyXaxtgbEBfuC7UyXnZ0hzOvfwADf8Awk6UOnfJC7Vrco03zONv98ljzbZtxSJThid1JUxFxHSTGV2m7YxsNPG59ESKslq8BBMfXincRc30ILsv/wBne9JxB0VZWTtdm6KEU7D/ADG5cfQXPuQp88VKwhhF3F5PI26o+AKFL4CjuHXmpauicC6PJ08V+ThbX1BsfTuXLhjxG7PZrbgO7uY8906pIHQxSyMFxlMNuZAIJt6W964yAVUkjHG0kMgeHE6WzAkfE+5S9lJD6mp420z4C0SAXMYdqLm2p8LclbDxFWYhgmH4dXEP/dZcyORwGaNpHZadw06G21xe1yb1TE4zFh2ZjiwXHRG+ptr7tbeicxzdNS9LI0NMwF9bWc3Y+8gJqbQcbNK9luIYTg/GtFXY/QUuIUkxdTyTVUDZTTh1skrA69iLWJA1F/BWv2pHAf8Ai6tmw/DKZ0lPHFGHRgMDbAl2UN1uSdTysOax6ir5J4IZHu6NscbB1h+ZoN/T6lTeFyxtmdNrIXEgAAk2tpr5XTWWkHAu3CWL1+F0cJlkzUoks4S2HVDe8+Go+q0LC6qmxBuakq4ZhbNo+5A8Qs7ggw6XhqWB1YI5Ynte2OQlrSMgJ3Hf3e5NsJxyqhradtDmdM0ZYcuWJrGgmzdTzvz3B9Fhmwwzb+TowZ54dfBtHDDnR4kWWO+y0/DXExtuPisf4Cxl1ZiLYK9kDajJmcYnXII3BA09R3HuWv0DSI2kEEEXBGxUY8csaphnyRyO0SY2XUVp6oQJWlmCR0lFJXC5JucobLSDlwCLn1SL3FFa43QIdtKMCkGFKgoQMPdJybI10nKdFZI0lccykaPsBRr9XKTpB1AmkKTHTdl1ABBBIFxdQsgAqBRrIWQAnqgjEIJgYnFi8Rd2h70/psTje4AOCwSk4tc6S2c+9W3hrH3VFS1uY+9dkp2cyVGo1NewAm4UHXYxG19sw96gsSxN7WE5lnfEnE74KzKHkJRlRUkaRiGMxhhIcFROJcXa4PAcFVKnilz2kZz71BYhjJmv1rqvUJ4B8Wqelldron3B0gGINb4qsS1VyTdSnB898TbrzCzbspKj05wG68TfJXaaTo4Sb8lQfZ668LPJXTEnWpfRc8jaJmPtPxXoI39a2hXnLiCubV4g9xN7Fax7aqx8ccmUnYrz6a7ruJdc3VwFJFhw9rJKpjXWy3W6+zqthp4o2ggWXm+lxLo5A66t+CcYmkDeuRZbRnRDjZ7AwnGYWxNu8bd6acd+0Kg4U4aqMWm++e0ZYYWnWV57LfevOVJ7SahzmxR5nOOwVE9qfE2PcRYjDSsdI2jgBa3KdHvIs53kAbKZ5FWiowY44o9pvG3GOPzg4lX1VNK4n7G2ZzadjdrZWiwby2N/FJYTUVuD1PRP+6I1Fn5SGu2sR5d3IqOwbD6jDG5oKh2upY4Cx05JriU7vvy8BpBuQOXf87rKLrZpXwXLGOKK+nonRUdTLG57ckzQbNcNrlvL4ju3sqhi1U6eHpnElxbZuu1tE0pZp5KgtlcXBhtryKfPpOmIgDtQ3Q+B1+qWSfIcI0Qx7Je4HUGx7ttfgneEwdDTx9Iw9LUOdI4DcNA0/sPMp5TUIfUNL23YOR5nkPTX0ClaKmAqX1Mh6rQGR3ChMpoYTUmZppxYOicMxG2d563u0HolBA41ApmtLhkyjTy/ubp/RQAPfqQ9zczydsxclZ2Bod0bQHaanxsm2CQ3fDqOj1jDsjAfzaG59T9EbDaRtQ8uJ6ON7us63atufIfE2TysDWxhkQvnGTXkPzf2TqUBkTGtAY7KN9AGgaD3pWVVjGspGVdVCGscGMsxrR4+Pl9UrSYf0scbLDsntDQEuv8A29ykIactjkla4F7o2tjdtYu3PnYFPRTfZ6IxgG+W2upsSShz0NQsinwvfG/MHPDQA0X1Oou75JuJqiKEC2rXZRY6m2gPzVwp6AtbCC0FzIw0nLuSST/vgm8mC9DVicxnKxoc0Hm7/wAlTdorgxpDitfT4dL00jniUgGnJsx9jcB3fr8lNYY6aeIRxSUtN0xu4uYA0bk207gdDpoovEqIGCnJb1WC5t35tBbxN9e4Jd9M9746R8pDJm3cbWJs0aDwuDqqjLZDjonaSoqKacuw3E5xICdXhguR+lw0I2Nht3BaL7MON8TdLLTzykSwdeZsjSc4/MTa5aRvmFxbcAXIyU1eGyllEHsjhiIEbGnK020v87e9StDUTU1TE6lqpOkicHMeAOkYOeYDSRu9wNR8V0VyRi3R604cxhmK4eJ2uY4g6PYbte3kR3HkRyIPKyks/esF9nfFDKStOJQXhjFm4rQMeZALkD7RF3jsu8W35gLc4XiRgc0gg6gjYrjyWmbxSaFr3XCEZjUYhJIGxBze9BrRdKFcFt00SwzQOSOiNR0xHQk5RolUSQaJoKGhF3hStK2zAo/L1gpOAdQKkQxULqCCQAQQQQAEEFxAAQXLoIoD504c/wC+9VoPBLv45izrDz98tA4Jd/HxrqOcuGL/AITvJZBxocuID1WwYv8AhFY7x1pXg+aSKZXpHpvI5He5ISFACcjlNcGO/wDVGeagZCpjg51sUZ5qWxnqH2dn7lnkrtih/hD5Kiezt33TB4K84mf4T0USLiedfbl+HIfNedXO65816K9uP4MnqvOT/wAR3mnEGLRnVO4Xm4AO5smTDqnlFE6eoY0Wa0Ou5x0AA1VsSJOjflBeX5C9pcHk5Qxl97+NlJsrKWmLZmtEjyAQ8tLyL8hy8VASz9JXPcWCSGF2SJjuy57eduYaPiU9pKuJscgEhLwc2ouNd/ppssL3ZqOq7Ea2ZrhHE0jcOcAB/hQ1X0zpHZ7WJ1sb3uE6ra1rjtkzC2mgJTekgFTI1rXAuvtzITkxpWPsMo3Ste5t7Gx220KsdFhuUNc4FpA08B4J/wAN4K/qgNcw6E6aK4PwQR0oaGggbEf2WLkdEMdlHZh5ZMGkAuc4HbvKL9mDpxG5x6JhD3HvF9f98Va6ilAlYXMsY7Afy2UU6nLKl4cBl0uLcgqTE4URzqQimJuLnPbx8UpT0fSRtL2dZxBGndqfcpVlKWRAbtzkG41FzofJOpKM008pEZsxj3M158gnYuJAtpGSYs3M/I3N1fO9k8xKnzTZWsHYvry5D/fBSUOGg1Li3McuW99wd/mpmPDWSVZIDQSwtb6D4c0myoxK7R0JfHlB6rPHyAUxLTP+0ydCzKwsDG89u5SlBhD42xjcZszj4CwA96mqHCDM9rMtjmGnv/uos1jAaYZRE5JiAA59mgjlYAKYn4fdVxkxMAe493dspfD8Clc9ge2wjba1tAVccKw6ONgGQWFwNErfwa8UlsybGuHXDOyGNuRp6twTfl/lVPiKN9DJRTNBGRwy5Rq4g87+q9EYjhcb4HhjLOIWYcf4R9lhD5omOa3YuvYDwVJsylFPoyRtUKeUtpaNsZcetK9oJtflfQKZoZ5OlZPDUzumBuA/KdB4aJlVYlTGoMc1IXjk4Odqe/KNz5lSmH1bdGgxMia3PIZmg5GjcnL7gBqSunHL7ZxTjsmuHKmmOJDFKacUNVTxkVEWXMwtJ7YaOQvcjbU6L0v7OcQjxHhqmmY6+VoG99CLj3aj0Xlmnq8Nlq4ajD6SpL2PDTnIzPbqSLA2s4XbvzF+S2v2AYj0eJYrhLHF9M5kU9OSdgcwA8yAPUFRlSY4aNlA0QcutsWoj1kAm8hEDkJCkgdUrKocNKOHJFuyOU7FQoHIOOiTBK6SmKjl+spGDshRjT1gpODshUiJdiyCCCBAQQQQAFwrqKUIDhQXEFQj5x0B+/WgcFG2IReaz2h/HCv3BptiEPmF0GJesW/CPksd4+Fq1vmVseKfgnyWPe0HSrZ5qSipvKRfdKu1SUiTYJDeRS/B5/8AVWKIkUrwmcuJxnxSsdaPTfs6P3Ufkr7iR/hPRZ57OX3jj8gr/iTv4P0USKiefvbcLwyeq84SD713mvRntseOik9V51l/Fd5qogwNFlJRyNpqZ0xALmE5QeVvDxPyCYwRmTO4WtGMxunErY3SudO4mK93BuhOlyPcAlN/A4L5GtCJZwGQxzyPj6vVtpc3J8Te6sFCCKcNl6SN/ZIAyud8AFC02JYa0hkNDHA8Hql0j3X8zfRT9FV1k5aH0zHQka2eHD0vqoRY0xGkYQC1z2gGwubn3qW4Pwzpa1pN32O1+XmuGkD5LiGxO4F9Fc+BcPYaxpLRlbyGllE3RtijbL3gOHBkDSW201v3KbioxlOax7tFykAjha0aABPacg2K57PQUaRX8TwhsmZzg4dxaFB1+DXylzZAdswatHETXXuF37BDIwgsBuO7RNSaFLGnszcYa+Nga9rndUtOnyS9bSP6AuO7gA6+odqNfNX44UxzCxzARy8ElNhcLoS1zSBcZh5FPmyfTRVsPw98zzLHHo/fTY7G/uU/h+Ave52ZmoPVcOfgpvDKGNgYY27jX+6nqKnY139lXK0HCiBp8CvHltbr2I8L3Vlo8JhiYCGC9rXTungDXabFPWtOjfekhsRhpWBoDWgJ9BDZt+a7CwW2TuNgsqRnJiJiu03VZ4rw/pqSQBgLrG2l1cGt5FM8TphJEUSCL2eWOMMHFNVvbmyZiSXAWb5HmoWM08bTRQVPRxgguytvnPMm/uHdbxWt+1CkazpMsbsrRmuSSFkkU1O6ps4MBve4AN1WJ2zHPGidwbDi1rpsPnyvYMzS4Wa524HPX/TutK9ktY2HiGliZmjE7OhfdoaWvuSzTwN/eqFgXQvrGCmqzDc2bfl3q0YFIKbFpqh/SsfQz08jwbACzrlwPNpDr+F/drl/hhD6PT1JKZYWSOFnPFy0cnbEe9KP2TePqPlbyzdIPXf4g+9LOKyChGQJNo1SztkSyz+SrDt2RrIrEdaJEWcDUHDRGXHqqFYkO0pGBwyhRp3SkU+TdPoTVkqCu3TAVbANSEdtUw/mCVoVMeXQumv2pneimqZ3hMQ8uikpqKuL9QRH1cX6k0JseIJo2qaRugmB856GT+ICvvB7/wCPg15hVd+DvjqAQC0XVw4Qw2VtZC830IWimmZuDLxin4JWPe0UkVDTbmtvrKIuiNxyWa8e4IZXNOXmolNItQbMoMiI96ma3BJGPOQFIR4JMXDMl6iK4MiXG6kOG3EYlGPFSkeAODLlvJO8FwVzMQjJHNSsibG4OjdfZrrDH5BaNWRl9NbwVB9nkBiZGPJaY2MPht4K2yUjCfavgjqqJ9m3WEV/DjopHNLNb9y9gcW4YyZjrtusl4hwCPpnWYPcuWWZxZ0xxJowafC+gaItjI8X8N7fU+ir9a5xBOchpB05H/RZad7QcOdh0MUobdr2vaPAhp//AK+CyqvLpJ44G6OygW9P7n4LSMuSshx4iNHEXPbKT1bncXu7YADmrtg1M2GBoqpHRuIuGutmP0b5Kv4XS3qWuEkcUUTcgJFyTzIG5PjsrdgzaeV942OdFHa8rzv4AfVUQkSlHC6RmZjCGj8zybf5V49n8DGskkDs5OlyqW6qpZS2NznSAdmNnZH9/kr/AMFC9DmYzKLi1zfRZZHo7MC2W2I9UXTiN9jpsmkZ0sOaVHV3Oqxs7US0EugPJPYpADa6h6Z4sLaqQjc0EXO6my6JKEtPNddC063F03Y9twAbp4MpZdu4TsTiJ0kZiktu3cKXpng81Flwa3Qi1kvS2vmPNNMfAm4nAc06jdd3ko+nIyg3FkvE4B4BKqyHFErCTyFk9hFh4pjSyNJ31CeMeOZ0VKRzyQod9knUNJiJvqjPOoRyAWWVkGW+0and0bp8otaxtof8rE8UoqAvfLNA1t7lsjRYE+Y7J+C9Ee0KkllpSYzYC97brGZ21UVcWRGIyOBIEmrX+BBHx1SxvbDNuKZE4RC6Oojkp6npHteAY5RZ1+4+ffzV3wyme+unldl6Nx6KVjrk9G5gBb7ze/j4LMsMr2U/GLqR8H2aea5dCHlzHDfS5Pjz+S1qnlIjfLC67qaQPFzq9haSR7hf3hdFpo5EmmbxwtVtrcEw+bPnc6Do3Ove+XS/ra/qpf8AKLqtezsB2AUwYbsBzsN97st9FZj/AJWdCb2JkoNsVyTRcjKSQmxZrUbKgxHViCWRH7JWyTlQAgd0RzS4WCOd0eJuYKZ6RUOxjLC496NBTScyU+6MZtU4YwWXE22zqckkMPsbt8x96K6jIFy53vUuGCyTlYLK2pIzU0yGMD3HK0kBOIaAgXLiT4p7HGAU5a0WTi5MJ19EYad40F7IKTLBdBVUvsnkvo8f1GDNfO2zRurLgGC5HstyTOKTPMPNXTh6K7A63Jau0HC9ik1AQwXCrHEWBfahdovrstAqmfd6BCjwwTNaS291GW6KxqmYfiHC8zSXdCT5BRwwRzJOvE4HuIXpgYJCILGAH0UHWcNU8spJit6Lm5SNqRiTMH+7F4ja3cm9PhwZVtIbse5bi7hynDMhZy7lWcb4abC7pYm2IPJKM6YSjaFeDo8hYFf6fVipHDDMkrWncK8Uo6oXoJ2jgapkXjkWdhFlnuPUg6Umy1DE4rsKpGP0+pNlx5Vs68T0YN7daN/7qoHx6O6Z7b7btCwesJFXK+xswFo/7rL017ZaN7+EX1bW3NFUxTEW/Jmyu+Y9y804xAYa2WAanppANdw06fVbYH7TPMtikUri4MLw10jgMgPWdc8zyHzVjdXMYwUkAtExoa4NG5VQwp5bWmfMS2JpkIPlYfEhTdBd0DZpnWZa7G8rd5WzMkWnBiZalnVJF9Da/wD5+S13hPKzD2NaCBa2vNY7w4XzVUZfnObUDub3n6LYeHXNbSMYy2UDTVc+Q7cCLLD2rlGlOUBxNk2hluQ0HXdOXMY5gLrnxWLZ2RQKepGwse9SEL3HUnRQsoEbjkdqTyT2nM7srRG4eYslZskTDTIRYED1TmmdNqC4eN1GxfawTaImyWZWFpyyMsdkn/Sh89s2a3SNAPcnVLA89Yyut4BQ81cSQG6BPMOnq3us1hy+OiE0OnRYKXLkt1j5lPInBgA7z6qJgjqSLue1vlrZP6eDTrSOJHonbMpJL5JiieMnWtdP4pWag6aKGp48vZJ3vqVJRyt6Kzhc7LSLMJxQ7EgLhronkYu3l4KMgsDY+ikotNtuXgtEzGSITiiP+EeSNLarGeJoaIxyMq4nxhznCOaPtsdbTTx+OnNbtisXSwOB1FiPNYr7RKNkdLJ0RIYHWLbjqu3HoRcf6bJPYnuJiPH2enxShrnvhbXUbmTMkjdYzRgjyvca62Nwtp4UqY5sPo3kBzXxZHZ9szHkg37tD5BYBx/iENUxkejpYdnX7cTrgad4Nx7loPspx77RT/u2qu4CnErSToRazvmtU2jlo9P+x2VrsA6Nry4QtaBf/q09NvRXgkG9v1FZb7BKx8/ClXUVDWNd9oLGtA1sHOGt+ZWlRzNEAFxey0XRlLs7MUWEm6SmqGd4RIqll906IJONHTSOoZ3hKdO3vCQ0LpKVc6ZveEnNM224TQxN51S9MEwdO0v3TmGdoO6zyukXjVseWGZHa4ApFsgKTkflN7rg50zo4Xof5xZJVD7Rkpm6pFgLprXVgbERe+iU/IVUOOF2LwVV32J5qSieC26prawh+hUzh9eHNAJ1WePNxezTJitaJouF90EwNQDzQW/row9FnmGmc5koJHNaFwtK10A05Kisj6405q68L6RW8F6uXHRzYc3JFgrTaO4CnuGI2ywMJCr9ZrErLwYQaYBYSjotTLI2nbktZMKmjYHk5eamWt6qb1MWa6zcAU6IWSha4XtyUDjlI1kZuBY+CuDmlrbEKB4ijzUxWOSCRrjm2UelgbFXnKLaqz0uwUO+Eipa61tlL0nJdGJ3EwmvcKVrQYyqrjUIN9FbakXYq/isd7rDKjfEyg49hLMSwnEMPkaC2pp3x67XI0+Nl5A40oJKHFmR1LHNIY3NpuRo+3rde3pYcpebbC6wP28cETz0oxegjMjmAukaNwLC59Ra/wDSDzKWGXF0XljaswiWmFO+djXh2Y5Lg8rgj3ixT6jeZZgHDMxujY+8j6KNY90edrrl7OyT3Dl6KUwsMpaFryfvpAct/wAo711nKuy04FIGvaxpzPJ+8PIn/eS1rh0E0bdddCdeaxrhotfXRwsuWgi/etswJtqRltNNVzZGd2Amqa5NufipGOJpbZwzW8dFH07bb6J/Gb2JJaPBYNnbEdRwtLwQ1oHcEr0Jec2ci3LvSMQhBF3POn6lJ00FLKwXL73065TRdUHw/Ix1nkeqkiyncc+UaJi7D4gQRJIPVOKWjFrmR9vNVb6Jpd2CcQakAeiTpahjTuBbuTh1HTX6wcTvq5Fi+zwnqRtapplpocNqxpZxKcw1Rtox1z4FJR1Edt8qc01RE92jk6/om/4SNJK9wF4z6p81zjazLd6ZwSgizU8Y/XW11SMJdjqnJLhmbZSMDbDXXuTOmAICfNdoL6LRGE2EqmF0ZHgsH9rFQaDEJGStD43G7mnm2+lv5gdQfTmt+cLsJWH/ALQeHPcY6iNt8wtc7DnqlJU0xRdpo8r+01sdPxAyaGVropmOLC3Yhwvt5/PwVx9mEYbieGFzibxFm2ljkOvoqh7RIGVUVNaCSGo6awba41uCPDXl33Wley7BavGOJqfCqQ9GXU/Wfewaywbf6/8ASFv8HKls3b2X4iMN4UYZ5LPqaiSYm+gDnm3wCtsnFlMIj96BbxTGP2eRGSNkVTNGyOJoaGnQtAsL8kv/APjeBxN5pvK+ifNIji2xOfiuAkgSj3pFnFETTrM23mkMR9lzXXdTVs8Z7uSim+zacPyurpwb67JrIiXBlqpuKY5Ow7N5I8nFkUX4j8vqogcETxwCOOoka0aabpvUcCSuicH1cxuNlHq76NFj0WGPi+keRaZvvSz+JYHiwlHvWYVHs7xls/SU2JShl9Q5uoT+DgjFo2hzsWlced49FbkqshJ2Xr9+Mz9u/qnlFjTHuHW1BVAOEYhA4MM7n2/MW2T/AAmnqenyAuc7n3LPL7omuPTNPoq4SNFjyStRPcKEwCjqsoEjgp37BK/S49y8rhkb6O1ygvkjJpn5tDfuT6mw99TEHyaA8kvFg93AuebjwU3BCI4WsHIWWuLxXKVyMcnkJL2lXnwlsbrhqTYwMBAIBCtUsLXA3VdxKkdDUvlY4ll7kdyvLg4rQsWaxh9sdqgq8cYpxJIDIwWeRv4oLlUWdZQxSC4NlYsAZkBHgmbmNspDCiA4+S+iyy0eFgjRLVIvF6KxcFfheqrszvuvRT/BrwAW95WLejZouserVx4uhEeqiyvyi6RIhUtAbdQ9bT9NcHUBP66ob0ZsUzhnFnh3MLLLtF4+yqYowRztAGxTilOoRMcINSAO9HphYhPEqiGX9h1MLsUPiDLqaeLsUbWsuFE0XB0Vyoi0k0/Kfkqxi7W9PHFIy4cyxBGmw96ukkfXOnJQGMUsU7+ilbcHxsR6rCSo6IuzzR7X/ZlNh1W7GsGpjLRyuzStjbpEedxyHcdllWITSfai1vZaLADXRemuNK+vdUTU1BiUzIo3FrSDZ3qRusY4iwEmaaolpYp5Tq10X3bg7vIAsVtjy/DFk8draG3s5p3S4jZ/asFuGDRlkTWu2Oqyv2U0ZdjMoeDoL27lrZtEWW2CnL2aYP1JaFlyEvLYWude5RX7ygjaOuLqv4pxeIa3LC4PsetzAHd5rJRtnVzUS6i9r318Eq2qdHYF2qoUvHDI82eNoI73JB/tCpmxhwhD7jm7ZV6bK9eJqtBiEhNi8PHcU9+3OaHFo25XWM0HHBNSHvAjubAEq74JxFTVmR/Sggi4F73ScWuy4zjLotwri5pJbv3JKrmcYCQbFFfVQSMjlYMpOjm/IpCue1rLgXChmlhqSpkyDpXOCf0FXA2XKJG3PeVUq7FWRZ4mOuQOz3qi4zjM0UpfTyzkl17tkIaO9VFETnR6Epq+naQ51QwX8U5fjNGzrmojAA11+K8zy8Zuha0CvGcizmXBPv0RaXHsbrqkR09RJNHzEfPvudh56K+LOaU02eo6LiWgfUCJs8Zd3ZlZ6WVk7GPY4EeBXmjBIuI5GMdJKWxMPVvt6Xur5wfiuJ4dI5k800rXDY9Vl0KSRMoX0bS4NEdxz0WYe3CnLsFhnzWa19n6X08lesLrXVcDZHEWc3QBQPtVwySv4Ve2JxY+N7X38LrW7VmCjTo8f8Q8IV+J8TwigzGAjO9zddbjWw5/MlehPZNwNT4LVyVE4LpRE1rgTex3tfnYAX81D8H4W6hxeWsqWOLTC1zW5OqZMwsfdb3K88SUEn/BEj4p5Y5HOvJlOW9/JY5c9dHX4/jJtJ/LNQ4ZqKerp3xQyB4gcNWuvbwU2I2kbLOfYXE+m4Yc1wIFxvz3WiiVb4JvJjUn8nB5uJYc8oL4Cuib3JtLSsLg7KLp0ZEUvBWqRy2xD7Kw6loXH0kduyE6uMqLmGyOKFyYxZRR3IyhNpsPYGEBospXMMyJM4ZTomkPkVHFKFrYHHLqEywCnb00hsM11M43MGsdYKCwSrDaqQga3Wqx2jNzpl3w+NoYLDkpCIBQtDWMsLp26vjYQQSsnCjRSslQlQdFHQV0UouClxUNtuhIGOXbKGxRzQ2ZzzZoab+5PpatrWk3VN42xgR4ZOyM2LmkErPIr0aY9HmHiHjKenxytgL3Do53t35XNkFU+LWdJxDVyD8zyUFuvHhRDzTs3505T3C5zn3UbUMLRdK4W49IVGR2GFbLRJJeAeSn+B3Z5VWHuPQDyU/7PXk1jwdgol0a0aKwWCZ4pIY6dzhyCessQkquNskRa4XBQ+jJLZQjjBlDmm4IeQlhWEsuDbRPKnBoIXOLGCxN1EYrB9njc5nILFvZvFJIZ1cxlrG3KkacjM2yqjKkvrRqVaKM3DfJdMFUTmk7ZIH8NMqpuifDsJrUDRQ0XFkRK37wqCxJv8QPNWORv3ig8UGWYO7iufIjfG9nnHiWKb/iKofHK9pzHY+JTbEqGWWjDn5i5zbXAsR4hW7jfDHU3EE9mjK8kt8jqFG1UrY6UNIzAN1C5otxPZyRU4ojuAMLjpa2aaMWGQC3erbWXbGXOGw0UDwXVxzYhWQxRljY2stfxv8A2Vqq4g+AgWuRot27VnGo8dGc4xXVcdU9kDC7KNtR6qFpsJramXppXGIHexVtxWJ0MhJaPNVrEKjE6l5gw/7tuxkIv7k1L6JcL7G9bwvUzEiKpaD32JHxUVUcK4nTEuNTTuF7m7w0H0UtR8H4vUSGerxB9SSOy6Rzd+WibO9nNZNI0PMVm3IOY7eK0V/ZDj9RGMdJUwx2MkYI/TICpnB8bZRGMSyXka4EE6JJ/A5paboWyxB4eXF7W2JuhDw7JBG77VJmaOy7LqP7qZFxi47NU4fxz7fDH0YN9OdwtAw+g+30Yb+ayyH2YQhpcy5LQ/qnwW+cMMjbG0W5brHidcZasyzjijhwWdsdYTnfq0NG48VTaw0DoXOmkAaRrrchbd7VsFo62elmqYszXRltwNQb3+qxzF8FcJXtfIXRZjka0WDRyHj5qYplakViWfAaAMldhFbVdJctdkaM1u65UpgfGtBJJBT0HDdd0kkgYxj8rTflZSNJw5BWCON5cWtdcAvO/grlwvwHhkc7Jvs8vSAdrpTcLZKL7OeUMieqoiMN9pZo8SOH4lglXA+I9Yx2kDR5tWm8N4lg2PUzainySt322KmsBwDC6KiMMNDAxrhZ/VGvmmlDwlSYXWy1FBD0TZO01hsD6LGcX2jRSi9MtvD7gXNDdWjZS+LwifCapjiG/cuOY62sL3UVw/GyIWDSCORU9Udakey2jmEH1C6MW47OPLqejHsL4mwqrhdHS0zhluxkhNrt22VkrZ/t3Bs8DD0jmPYL94JssmNJJh1f0Q6vWtvutS4fa8YFFTvOs87Bbvsb/RebyldM9+eGGOpR+0X3hCnZQYJBA0AaKaMwA3VYjxKOK0Qdo3RKHFWnQFetD2xSR8vlbyTcn8lg6cd6M2YX3VaOJG/VBPkjDEXAXNwq5mfEtHSjLukXza7qLgqzLEHA6WRJZ3C5JWkXZzzdMlGTgvOqFRKOj3VdGItZM4F3NCpxQdFe6hypm0Y2rEcclBY7VQGEvtUyFLV9cJcwumNE/LK4jmuuD9pzTXuRb6WYWGvJKzS5raqPwelq6wgxABm2Y7Kcbgz25S+e5HcFzyls6YI7hNLNIM9y1qlXwljNHEpzSwCOJo8EaRgIslYdsg62RwaWjdVPiHC3VsD2vlcwEcgrPXyBs7m8wVHVhzREKbLS0YJjXs0ilxGWRuIS2cb9gILVKmmvM4oLS5Ee0r9U0EIlCQ156qMxwe3UpSENB0VvE2ZxypEuwh8A8lJcL1QpatwOl1HQNP2cOHcm00ropA5psbqJ43RpHKrNeoKxksQOYbJaSZpNrrM6TG56eC9yPG6FPxdM6oDHnRcnNrR0KEXtMvtc4ZTbdV3GSBC/OAbhMzxG15sX6jxUfW4mKh+TNoVDkUokE1g+3C2mqtdB2WgqpxyB1eSNg5WuhcCGkLsx/qcc9SJVvZSE40S7Oykpx1UMaI2UfeKDxhvWU/KOuoXF29ZZZEaQezPfaHQdLSRVjB129U/MfVZtjZyUbZRsRqtrxil+14XUQgXdlzN8xqsixiidJRzwAXLHZm+S45LZ62Gdwr6ILgN5GKVsmtnMaAfIrQ6UiZjcwG2xWecM3pqqSFws8k+oV/wuZrGAk3sm/wBRyXuBiOCx1LCOiaLjcBQsuACIfdtaLK8RyskAAslDSMcLBg81EW0Nqyk0dO6Edcg22tqj1EtQ5hbTwO7rkWCt0uHNPWSb6C2lgPILVNiqigS4fO5xM2rzyCZVdBNJ1C0i2gutCkomR5nuaL96hqyNhkJDAL96rlQnFsj+GIBQ1EbGtHcVsHD0l4262KymnBFQC3ktH4ZnOSNztNBfVKPZrGOi6Y1QR4jhwikAJAu09xHNZbj/AAzUU9S+Rjc7DqWn6LXqNzZKQAuGYdya4jSMkju5l+abjsyUuJilLhT4354HZXg3DDrdXXBWTMA6RoPiNFI1WDU+YvjZl1ufNchgEAF8wB0UuNGrlaJuknaIr2ue626lIT0kYHPu7lE0sYcNtR4KXpBlLQdQdimm0c8kiRoYgLabp7OcrAEjRkA68kWqku+4WiejnabZgGJmSqx1zG2NpSNPNaXDIyhweKrmc0NpIJZna+AA+KaxcI01DLLXue6dzpC4Aja52UB7U61+HcEVTpDaevmZDG0bNY3rEDw0C5IYnz2ez5PkReJuL6DYPxA6cGV0l76qw0WLB8YN73WH8NY4RCYHuyvHerXg2OFsnRPdo7YjkvZUE42j5hy3s1iGrEY3vdCWs6wGtiq5hdd9oa1pkZcb9ZPquYMjLukbpsLrgm6bGky3wTtjgaxp2C5nkmeI26lyquHY0yQ5XusQrPw3VxT14aCCbaLeORJHO8UpSDswRpkc6VziSeRTbE8JMMRdG55b3Eq5xUwtqNUniFI00r9OSlSbds7OCjGkZNWwTRvdluu4c4ulAd6qx41TNYSbBVV9QIKl19NV3wmpKjgnBxlZruDMZFTMYwAANT/dVPhnGo5KVgc7rAWKl6nHKWBmY3LlySVM6ouyb6UBo1ScswDdFWabGzLJoLAnZSD6l8sVhpdFMERVU58lVM/vcbJF2YN6zMykREL7I3QAjZJLZo3or8scbn3MBHqgp77G06lqC1swoyRuh12S8Qs8EnRMJ3uA0XaJ8mYBxNl6fC0eU5tMtFJIDA0HmE1qmgOJR6cAUzSO5ITuJvcrBwN1MexyRPpCHNGyreJFscmdlwfBSjb9EbEqHxBkrnE2NlzS8a2dMfI0RbcTeKktfLlHfdOosTlbOHNkD2+aYPpg6Ts6pxDT5T4KfxEy/wAtokcOqJn1RJabFyvuEm8bVR8MaM4V3wvRjVThwVERnzdk5H2USXZGiPVRZOysjVDCUddQ2LjUqbm7ah8WG6zyLRpB7IdptK08r6rOuKMNkpsVnjiFnMcbAjRzTqFobzZ480x47w5r6CPFmCzmARS+I5H6LmlG4noYJ8ZJfZmMtBTiN9S+FrJ7aEd6PQykHu10Tme4a5rxcn4JlQu5Hl3rH4OqSqRYaV7iQTvyUtSyvtY3uoSkdspWleLhCRa2S0ZzDUbokjLa6EpOOUd6UklGXfRaRBojqpjn3JIPgq1iDw2Yt015KfxSrZBE4kgHYBVaJzJ3mZxJu428ldCF6XKJhcXG4V64dAe1rhex5KkQMvUtAItfa6vWCSxNEYzgW0snpGuOLZoOEtaKZoOptunszG9CSbJhg7elpQ5nILld0xpJuubhpIVNaOWSudDCoLXTFoAGuyEcTXCxAVfosWM0hbJ22mxCmqGbpHAg2tuoUkzWWNxJKmiFsvipCnjI1Fym1K0G1t1IQtIA806TOdsPEXjXUWQldYC/NL5W2vpdNqtwB10ABJSSoi7IqOqJkbARcX0PeLrJPbviDK3G4cJicOioGnNb/wCR2/uFlqFBIxsbqid1o4wZC48gNSVlU1NDj2LVVfK03nlc+x8T/ZaePFzTf0HnSUKivkzCspXRnpIr3Hcpfhlszw+SSR2YbLSP+GoDFaOmae+4UZV8P/ZA50cYad9FUslaONY72PsBaRTNcHXPmjYtUy0+V4k58yozC6w07ujfcD5LuM1EMzBdryAs443JluaSCScQsjkLbgO33WgezDFo5MQbLI/VzbDVYXibBHUmUPda+ynuFMbfQytc2UjKczRdaz8eSVoyjlTez1lBXsIGoK5X1rBTPJItZY/hXtDoxTjp5mxuG4O3okcS9pVDUtMME7Tl3N7XWUVJGknFlwxzEYXEtJCzjiSvbDO4tde2qh8U4uZNUtDZNz3qFxbEftMlmuvew3XRiUjHJxZeuFOImvuzP1m8uasEuJyzOBEbyBzIKgvZ3gMYa2csDnOGpK1ChwqN7QHRggeCxyeR7qRtjwVG2QmD1D3ZHZHe5WynqW9EMwsux4bHEBkYAhUwFrNhZJZgeMOJmuOicQgnUkKCdUdFJYp7S1bnjq6reHuMZ+0lrDvQTQOkIvdBb8DDkYy5zSNUelDS5RslSAbXStHWNzbr0ouzzJxotVI3+HCRrWgtK7QTh9MNUlWTBrSVHyaf6jSLO0aOK5KC8WJSQqmkLjp2WvdXJER7CCBjZLkJXo4XG2yayVTc51SbqkAkgqFRTTJOmhax4LXXVsws9VqpOH1GeQXPNXbCzdjCubKdGInYeyhIOqhB2V1/ZXKdIynHWURiw0OimZx1lEYsNCpmtFw7K9MbPHmpyOlgxDC5aKpBMU7MrrbjuI8QdVBVPbHmrFhX4TVljRvkdJNGNcT0c+EYjPh1X+LEbtfsJGnZw8CoBjyxzbndeh+IOH8Ix+kbFitG2YsH3cgJa9nk4a+myw72iYPBw9jklDSGX7O1rHxGR2Z1nDW5563WWTDw2ujrx+V6tJ9iUFUAACdFI0tUG2s4323VUZUE7aEJ5BVeNysDsjIuFPVNIvcX8V2evaxh1UDBU3bqdbck1xGryNNnX8AmjTsSxqrlqZi1ruqq5X4rPhgAIPV5Dmp2HJkLnHM4i/ko/FaZlazIWBwOq0RDT7I7D+K2TyteyQgjdrtCFbsL4gJka7pS2w0sd1nU+ChkpLCW630Vl4fw+LpqeORwIOrrjX3pyih4c0os2XCeJ20OGfaKisjhiFsxc4Af5UjDxtTYnRyNonGTM0tYctsx9eSrFNQ0ctGyGSNj2t1bcXUzgmHwx3ywtBAAtbmpjCX2bOUZO2iCrWVNJJ07SbHeymOHsXDyAX6+KkqyjbNG9jmjKefJUWcS4VihjOboidD3KZxraEny0zW8NrmHKp6mnaW96z/h6q6UNFyRbRWdk742t13GhUqdHPkxonnynkQEwxSpipqSpqql4bDDC58jjsGgalJQ1Ydqd+dlXPavVGm9mfEM7SM32JzAf6iG/VawfJnPNcFZSeIeNqKsw4YVhMzpYHaSzWsC2+jR9SluC29PIAWaX0WP8LzvMYLyL3sFr/s6qg57A8NFl1SyQww4xRx1PPk5yZp1DgrZYxdosUji2ARiM2Y0WCmsGqW5RqNk6rDG9hvYrzpS5bOpRrRkOIYH0E7peisL62CY4hSs6L8Ia94WpVTKYscHtaVWsXp4NQGMsFtjzceyZ4eXRh3F0H2eW4abc1BtldHYg+KvXHXR/amxMiYQ42KrktJBGAWxggjmvRj5UXHZwy8aSZCPr5XtcC4qErKmrY4lmZvkr3SYbTzxmQRhoGmnNEnwqjIP3Db81H5EL6H+PJrso1LW4hJURh85Lb9yu9Ax7yw5r6hMKvC4IJ2uawa6+SnqBsbCw22cCtlOMlpGXpyi6Z6E9m9Iz92wucADlCv9LTsbsAqB7P66F+HxBrhsrzSVLb7ryq92zvldaH/Qt7k3rYG9GdEoKhvekK2oaGbq5VRnG7Kti0GSQv5JKirWMbYG6T4mr2xxO626rNNXhjCS4BdvirRh5C2XhtecugCCqUWOw5B10F3cTjMunlcbkFJ01UQ/U80d4FlHzXY6471UXRzTVl7wmpJo2m65X1P3Z1Ubw/IX0Iv3ouKyFkbkOWxpe0Sjq7i10Z1QSzdVyKts61+akYakPj3VSlaJgqYarqHg3BKZnEpWutulJ3ZwUwkjGdZW0atJlnwKsMr26c1pODOvEw+Cyzh4APb5rUMEP3DPJZT2XAskHZRndlEg7KO7srBdnQNJu0onFRoVLzbqJxXYqZ9Dj2Vur0cPNWHCT901VuudZ/qrDgxvE1Z4+zfJ+pNj8O6xv27wWxOhqTtJAWeZa7+zlsY/DWbe26jNRwzFVtF3UlQCT/K8ZT8bKsyuJPjusiMZjJDrEp3DcPJ2ukIrOsfROIu2G7c1wM9ZMkAckOYkqOqM0hdJe9tbXUpLA+Wi6gFwVTcaxKtw97/4eSQXteOxVwRblRLsqHNJsNjuO9KxzuAcXAG23kqQOIJGjM+OSnv2s7dE6p8fpyA3p2m2/WC0oOZaoGxSTHMN9wkqyobT18Zi0F9wo/C8UpHytvM03PfceqkqkUpkY5uRxI0N0ykqRfMFxOOWlYM9nNA23VrweuYJGtc9wv381leH11HA1rn1LI7bgutdTeH4/SNd93VRED+cKedGyi2jUq1odFfsHTT4Ks4vTRulEcrHZrWBHd3ppLxIG0QIlD7WJyXcT7lXf+OqWfFMkj3xvHZD2EH4hS5JktcVsuuARSUk7G5y6Nx08FdsodBa+2uu6o2FYtDVshMOW+bkFf2WfSseDe7Vg47IlLoj43uE5a2+llU/b9iApfZlUQ/mq6iKEDv62Y/BqtjHATuNlmH7QE76sYXhbDozNUSDxPVb8My28WNzSOfy3xx2ZBhExEOWxBBV14UxiSika4yaDxVYiw4tbexBSzIJW/mcvQnhUjy4ZnE3LBeNqcMaDKRopj/jWllbkEpB8VgNM6qjtklePVODPWneZ65vw0b/AJf8NrfjzZybSC3mobFMcaC5hkAv4rLvtmItFhUyBNqqevlHXneUl4bXyV+WvolOJcQEuINeHAtB11UZW1jRkDXA23UTUx1Zd2yU0FNUh1w9y0j41GUvIv4LhhVZE2ncx7rF22qUmlZqWvGulrqrQU9SdS9107DKoNsXlaPxvkleQOsSrBmGlw0JFmJ9Ua2NwmMkM9yS4nzTCRsgkNyRqtMeNx0ZTny2a/wLxa+ma1pfp5rVMN4p6SFr83LvXmfBXyNc3rFaJgNTIKdoLza3eol46bs0jnaVGxs4nHN/xTLFuLmNYW5tfNZ5JVvDTZ596rmJYo5s5a6Q796X46H6zNBxPFnVtrO081ETSyZHAE7KPw+sa+BpB0snctRH0RJI2W2OKXRE5WgsErhHYuQUX9uhBIzc0F2Ucw1knAao6apDiQuVMtmFRLp7vIvzUo45SL9wzIDRDzRsccBC435JlwlJeg9UtjjvuHeSl9lxftKQ+ptIQDzUjRVZLN1W6iQiZ/8AUU8w2Ylh1RZKLD9o03TKeqIfa6bmQ23TKqlPSIKbLpwzNme3XmtYwJ16dnksX4SeS5q2Ph43pmeSzmaY2Wqn7IR3dlJ03ZCUd2SsEdA1m7Si8V7JUnNuozFeylPoceyrYgDm9VP4J+ExQOIdpT+B/gt8llj7NpvRON/C9FX+JKBuKYVW4c+1qiF0YJ5O5H32VhaPu/RRdX2ytZKzKDp2eYGmaCrkp5Wlkkbix7TycDYhOXuIDZG6Eb3Ux7W2UtNxrLPSOGWpYJJGjYP2d79D6qBhlD2W71w5IOEqZ7GOanFMs2DTMdS3O9tkyq6COd73OYB4Jjhsz45AwdlS7Xd+nJSnRqlyK7ieDU7m9gdxFuSh5eHMHmJzUzQ7c2srfiByG5OYKIlhzvBact99VaZSSIqj4Z4faBnpXknct0t7lLU2BYExhLaeqIO4E7rH0UjhlM1sRJFybX01Uzh9PG9tuiAI01VGtV0R1Bw1w2+16LQixLnX1Vy4c4T4e6RrmUEPIg2BChaaiy1TXOc5oJ5baq44G1tKwB9ie8bFQ3RpeiWGH0tPaNkLGjuaAFCY7wtT1RfKIG5uWmysMVSx7wXa5dduSmWxRyxhw0uLqbowm7WzMcDozR14jAILSLhaVTVFqNoIANtgoOvoGtrelDRfvT+MtjivpeyxlK2NR0hYO1JzWB8Vk/FkzcWxyoqr3aTlZ/SNB/f1V34sxQUmGPYx1pZgWN7wOZ+nqs8c65uvR8LHS5M8z/IZU2oIaOpGAcki+kb3J/oiuAsu6jzrGLaYBKCnCXsLo7UUFjcUzSEV1ICdk8Fl2wToVkbJRNI2SBoBfQKXIRSNUcQsYRUmT8oslH04LbWsntu5Jv0ToVkdNStyFQU9OBKfNWiW2U+Sgp2/fHzU0Ns7hzcrxorrhJLaZthyVUwxl5RdXPDmDoGgDkq4i5HXuNiTdVnGjGZy62t1bpoh0arWK0jXSONiCqUBOQ/w6pDKZmulkhidf0cTiHaWXGU7mUjSOQVb4ile2F4BOy537WaraIqo4kDJnt6TY96CzLEqqZtdKLntFBX6hFG71h6pUMe2fNTVSwkGwuo6KncX9k7rdHmyLfwff7AfNOsaF4HeSLwpGW0bgRzTrE4s0btOSTWzWP6mY1MZ6Z+n5inOGxusbBSjqAOneSPzFPqShDBsnxJT2Rrad7+VkjNQu6S9rqyfZw0aBJPhB5I4lB+GISx7dFrXD2lMzyWaYKwCRui0rAPwGLLIjTGWuk1YEq7YpCjPUCWcdFzrs6RrPuo3FOz6KSqFG4n2Ep9DXZVq/tqx4FGehYfBQM7c1QB4q24NGBE0eCzxo1m9D4NtGqdjeLwVNBWPwypjl6GR0Uj26tDhu0HwVD/aI9rkWDUk/C/DU+fEnjJU1MZuIQfyNP6j8FMcLYMcC9muGYbID0rKYPnJ3dI/rPJ8bkrtwY7fJmDdOjAKzE58a45ri6R0kcQeN9LXsCnsMskb8pPko7g2kyYtj8p3NY+JpPcHEqZnp75XWI+i8zNK57PYwr22L0tQWSg5tVLxVOZwdv3hVxoIOvJP6aYtssXBm0Zk4+Js8eW/qmwoXsIYTpfS5StJJnaXN101CUmkdJJG2MgAHW6aZvFch1RRlrQC5tlL00Dm5bC5PIFRlHDIZGBv6vRTuH9W7TrlPuVWjaNLse0kMdg1zeuBuFLSwZo80TsrnCzrpnRBjpz1bm21lZ8KpWSWc5ti3U9yNMcuNDLBaKbOM7SQ3ndWSKPKy+bYapanZFDC0MOvNM66rZDE8nQjbxWU2vg5m22N6sstmIuU0hY+edsEXWc42N+X+EhG+qrn5IGEi/Wdyb6qfw+lioIi8m5Au555rOMW5JMpyUVoz/2r4RLhHELIzI6Wnmga+FxHLYj0PzVNIK0/9pptZSezzC+JaVnSHDqxrKptt4ZBlPucGrKsMrafEqJlVSvD2OGtjq09xX0DiorR83ycm77FSFxw0SuXkuFl0gEAEdoSzYwBsjCPwQAkB4Llil8i5kQAiQuEeCcCO6MYwOSYDM6JORO3xhJOjKLFQ0kNmHyUDO4ioOisc0RsdFFTUp6UmykYMOdaRp5K54Y5phaVVKSmNxpsrJhrJBEBYq0yaJZzQ5qZVOH9MT3J5BG91gLqQpKZ1zcXut4bMpOiKbh1qUNA5Km8U4U8MeWjcLWIqO8ViFBY5h3SAjJdZzxps0jOkeZcQwKqdWynondruQW21GBXlJ6Ee5BT+OHqjt1MMuyJFStBvZSRbYIrQ0LVHC0TGAQgQOACdVkIyHREwEjo3J3WjqFS3s0j0Vf7MwTP0G6XbC0NXJTaZ3mhn8VdkUclawBNJcvIJxI66QcBe6lsoc4UfvAtG4fP3DFneGC0gWhcPn7lqwma4y10h6gSzim9IeqEudieS512dIhPso7Ex92jYtjOEYewursTo6YDfpJmj6qg8W+1rg3D6Z/2XEP3lOB1Y6YXBP8AVsnJWESWqpI4JTLK9scbAXOc42DQOZWT+0v2z1U8U2EcLSGnpWgslrNnyd4b3Dx3VH479oeOcTF9OS2joifwY3WzD+Y81R66RkUIjIzOOpAOgShja7NHJMluAaSXiH2jYNQzO6WOWrbJMCb9VvXN/cvX+Ni+Hkd45LzJ+zRBBN7RJqgtOaCjcWA62LnAX9116gxZmajFt7L0cSqKOd/sea6eL7HxNjFIRa9a+T/usVIzw3AIF+9E49Y2i4/zttaqga8+YJafkE8jBkY1zV4Pkx45Gj3sG4IjHQEiwHkk3Ncx+x81MPh0HvSUkDXCx1CmEhyiNqOpLOybEck9iqQZA+2nO26ZS02lwUi4SxnUG19wrcVLocMjiWWgrHNmzOeSOQA5Kw08rXZXNcG33t4rPWVOVws4jv5KaosTcWhpN/HwWbhI6Fmiy9Uz3QSNcQHMHvKs1BiDGNYWHQ8is5oaqd7gA9xHmpymqahgDYw4Hvtc+gWck0aepFou0mIlt8ru70SdJTnFKr72/QM1cB+Y9yiMLppZrdIXZeZJ1KuVBG2CBrWiwG5UrRhNivRwwRBrWiONo0aBYBVGvxaTE+LMPwOkP3YkE9SR+hh0B8zZP+LsXFJSyBrgLDXXdVD2KyvxTivHMUfdwY6KnjJ/6nH6Lq8XHzyqzLLLhjbNw4iwGm4n4GxHh+qH3VbTOiv+lxHVd6GxXhHhytreFeIqjDqwuaYp3Q1EfIOa6x+S+g+FtIpG3XjL9qzABgPtYqqqmY2OLFIm1gPc7sv+Iv6r2Ye7lE+femmWKnMdRCyaJwcx4uCEoIvBUTgbH3Q07I53h8R0NtbeK0CGWOaISRuDmu2IUNUXYURLvR2RwUZvvSAR6NDok4AXbIoBu2NHMKWARgNEwGbofBF6DwT7JdGEY7kUBGvpgRskjQtceypjox3IdGAUUK2MKWha03yqWpILWFlyEAck7iLQbqkkS2xxDGBbRPovJMRMAlBVgC11opUQ1ZKQSdVFqY2Sa2TKCcuHV1Txgc4I5bHRGzUzOkPVQTmawkIO6CvkRRTJ5NE3EmqTkkzIrDqsbMaLNw+67HKQrCchUVw86zXE6DxTrEsQoIGHpq2nZYa5pAk3suPRB1TiJ3+aSznvUFjPF2BU0z7VgnN9ohm+Krtb7QLXFLQgdxmfr7glY1Bsvxee9IVVbTUzc1TURRD+dwCyit49xqZxZBLFFfS7Gbe9VitxOpq6gummfK47uebpcjRYvs2w8dcP0LzepfORv0Tbj3lGf7dqSjhczDMGfOW/nmls33BYHJNJO4MaTl2AQeS7LFHsPj4qWrLUEjV8W9vHG9XmFJPS4fFyEMQJ95VRxLjvi7FA+bEuI8SMPMCctB8AAqvZtw2/VH+3XTmle2SRjhE3sNtp5pUkWPXz1NU7ppnOe3cNc/MfM3SUsrxoWOHwSBcy97uHxR+kN7RzG3K+iYUdiu59wwkjvKSqxM55IINuQclHvkLdZdEylyk9V1z4iyQzUP2ZMx49qbty/wALY8vzBep54jJRGwuQF5d/ZfDhxvWMk7QpR/8AsvV9K3NHltuF2w/VGPyzzd7ZaWSHinCajZr45WHwIcD9V3D7ljSD+XUd6uXt/wAHLYMOrWtOVlXYkDYOb/dqp2EtcY7jS2i8Tzl/6tnveG7xodvZmY4i5siCMaaEXspCGElg8BqgYQ431Pd4rhTOqUbRFSRXuLJu+G40OvJTMkXXPV05pGSnBI0W8ZGLiRsWHtlaS4XR6ShkE4Y0DKdyBqpSmGS/Vue5SmHQxSMBIO+l0nNjWMm+GcKYyFr3AG+91Px0LA8ObukcJhayANA05iylWuaHBt9b965m7Naoe0MMbCNNfLknFbXMgicA/W2vgmElYGMADvElV3H8THROaxw13KuCsmRXPaFi9oJAHXurX+zjhbo+FI6p7TmramSoJP6b5W/BpWP8V1EtXP8AZYCXvkeGNHeSbD4r1J7N8HjwrA6OijHVp4WRDxyi3zufVep4cauRxebOoKJdYG5IWheW/wBuCKM41w7O42/hpmm256wIXqfZoXk/9tWpbJxHhEG5igebeZXZ46uTf8PJn8GJcPTxNvGC9l+ZN7K4YLxBNhZyzt6SnJs7L8wqJhLnsIcYbg/yqakla2MuY619w7ZP+DZrGH1tPXQCemlbIw9x1HmnbCsZw3EqqkmLqeXonHm11rqx0PHdXSMH7wpmzxjRz2GzgpcH8AmjR7oZlAYVxZglfGxzKsRF2zZNPip6JzJWh8b2vaebTdTtDDAo4IRLIwCLChQEIwISYRkCD3CBOiIuphZ1r7JVj9U2t1kqxpKAHGbxQaSSiBp5owBCLESGHOsLKWD+qoGnfkcCpCOqZlsSqTExSeQGTUBBMp5gZCboJ8gMoxXi/BsPkMb5zNIN2xC9vVQFbx9O9p+wUgjB2dIbn3KhxxttmdqOQ7yg6VznZAbd/gotiWNIm6vHsUqnOkqsSnI5ta8ho8LBRlRXveLkm3K5vdMXvzuy3IaERp6R9zoxu48EF0OXzuazO49Y9kd3im75CGam73b+CJm6SQvd2W62+QQjAc90j9m6lAwSOMUWUdpwu7wHckyMkdj2ni58Aus68pe/UDUozBneXv23KQAY0Rx5ies74BBzhGzQdZ3wCF+kkL3dkb/2RbGWQ8zuUAdY0EXkJF+4JQOkGjJfS/0QMthZ8QNtNrFc+5drmc3wOqBhnO068bSe+1kXNFf8Jw8nI4idp0UgPk5ElErbktNhzypAFmkjy/huy/1Ju9rSM7A62xBOyMx4kkLHgXPZNraosV8xYdMwt6oQM1n9l0F/HdW87MoCHf8AeLL1dRdkLy7+ytB/6zjVWR2Y4Yve5x+gXqOh7IXZD9UYvsiPabgn734NromMDpGR9Kz+pnWHyI9Vh+ExgMHcV6ghjbLTvjeLtc2xHeF54xPDXYZitXQ5bmCZ0foDp8LLzPOhtM9f/HT04nKVgsWW8x4Jy2AkEAW00RaeN2XPlBdoN1JwxEkEg3XmNUeomQs8JaRYaJJ8Qtfmp6rprs6rdQo8xgXBZtv4KokNEUIj0wdezjopjC7NcL6ck3MTc40AO4T2LKx4sPG6JFIs9HUNZC0DeyMZjnzE3J71GQzgMA2G5XaiqytuHWHgp4isWxCtDGEEqn43Wmxv1dLNF9E6xOua4yNa7VmhHdoqjij3yPuXusD3rSKolj/2d4c/GPaBQNcM0dO81Dxa46vZH/cWr1vgcHRUsbbWsFg37OuCGWasxV7PxHiKPT8rdT8SPcvRNMzJGB3BenjXDCv6eN5c+WSvoVdsvHv7X8pHHVOwA5+g00+S9gu2XjD9racy+1B8I16OmY0DxN10eL1L/n/048naMlw8zgfiEnuzhSQllylsrM4t+Zt/ioenZFDLlMtgTp1d1KNaC3PFOz32SfZYnNJC2OxiLSP0uTUTRZicr3Aizm3GqWqG1R/MHDvuEgxk9zd7R/1BCdCaGfTSYfU7dJTS7g/7upejxauoXtkoKyVrOQa/bwTOeB00TopZY/5SXXsVFsc+OMgXDozYp2KjSsM4+xZkYzxw1mUdZruq/wB/NWHDfaFhE+VtZFNRuOnWF23WQNmLmNnYSHA2NvmnD5mzQ53/AJtHeaHGLC2egaGuo62MSUtTHK0i4yu1TkLz3htZU0jw6nnewt1BDrK34Tx3ilPlbM5s4b2mybnyKng/gfI1cLtlXME4ywfEWta+Q00h5SbX81ZGZXsD2ODmnYg3BUu12OrOADMlWkBEyoNI53RYqHLACN0q1gSER1Fk8YNErHQTo/BcLEtZC1+SZIzkb1tyglpWEv2QQM8nSSk3dsNmhEPVj36zvkuduUMGw0/uuBwkmv8AlGvoEDQJOqwNv1jqfoF2UCOMR8zq5CEdJNnedNyuNJklMh2HWKACv6jRHz3PmuzWYxsQ33d5oQjPKXv2HWJXI+vKXv2HWcgDjxla2MHU9Zy7IMjAznuVyIh8pe7W3WKDXZpTI8aN6xCACzno4xHz3d5pSONoYAyRpcd7pAHO5zn6i1ymlPK6KYwyuHRnsOPLwKTYyTf0o0cCQO/UIuZnNlvIogMrBdpNu8G4RXT/APyMa4eSADucy3aLbd4ST3yMN8xHMa6FEkLXNztBABsQeSBPSQ+LPkgDklg8PboHdYf75pWTVwkGmYXSTLuiI5tN/Qo7Tmp7c2H4FAG2fsuTN+241Bpd5glH/wBgvTuHatC8k/sy1Yj42qaY6dLS3A/peD9V6irMZpMGo2zVRcXP/DjaLufbf08V2w3FGVbLlQN2JCyT2p4aabjOeVrerURNmHde2U//AKqx0fG9WXh0dBCGX2LiT70jxlOziXCmV0VI6OtoTaSMHNniduR32Nj6lc3l4ZOF0dXiT4ZN/JQIWtyjzUtTRnQi5CjWR2OhUrh2cnblvdeNOJ7UZCz4Opsb81FVNLZziSNdwrA4As1002TCeMan/CmMaHy2Q/2dutrAjY8khOcgIeRbvUjKA1xvax5plVhp5aIaLjIPC/NG3u5IVMmnW5c1yLRoGt+4JhichF7gjzFlUYsmUkiPr5gQ6wtffzUDUB8r+jjaXOcbNaBuSpGscC2wIJ5i6unsY4LqsWxuDGa6BzKGE54swt0ruRHgO/vW2PE5ypHPkyqEXJmw+ybh79x8L0dPI0dKIwX/ANR1PxJV5aLBIUsbY4w1osAnAXbOVs8a23bOO2K8P/tPSl/thxa//KZG0eeXT5r3AV4b/adAHtpxpguSXRH/APzC1wPUiJ9ozqKnY+J5k7LG731vyRaeWO2SRzg7mMv+U5qB0dEwAayOzHyGyj5gyN0b3MLnG5IBsSOQ+qRYvURxnXpbW/lKI1sW3SH/ALUpHNSSMH3Umo3zLpdSj/kvNu96BCLmwtdq93o1N6lrHPEzAbWyyA/NO6iSDLdtNr4uTZlVdzmCJgDhYgC907AQgGSR0ROh0R4SQ50TuenqiVEbopWhwIBGhPMckJz1myDTML6d43QAene4PLL67gJyJC5mnbYLjxCYyktmbMOevqnGfo5mvGrd/Qp2Ie01RltILj9QVjwfiLFMMLDSVZMZ16N2rT4WVRaejmcwnqlOaWUlrozvuPNVd9io2Lh/jqgrmtjr2/ZJtiT2b/RWqNzJWCSJ7XsOzmm4Xn2Gps4Sb8nDvViwDHsQwaVrqWUyQO16N5uHD6FRLHfQ1L7NnhunUbjsozgrEsP4lhDaeoENUBd0D9/Md6tkXDlURcSM9Vg5KLpmii3tETco8Zu5Sx4drGjtsK4MBrQdMvvT9SP2Li/oiZr5ygpGbBq0PNwz3oJc19j4v6PGcJywvfcXPVCKCGRE21cbeiK82hYPVCTQMH8vzWpAe+WnvbV5+CGbJTi27zf0CLUXBawflahN2wwflAagDt8lN4vOvkEUnLB3Zj8AjVJ+8DGm+UWC5OOvkB0aA1AUcHUpyb6vPwRXG0Om7z8AjVOjgwflGlu9EnuZAzk0BqBgd1ac8i429E3qImvpw127zf0CXnvmawflFrLkwHSZQdG2akAzppXxOEUjiHW6pvuE7ZedxbJbUdU2sbotVCDM1xbo2xYCuvBa7TQbj5pAEiHWMbtM+nryRqYhslnbO6pXakDMJG7PF/VFl1IePzC58+aYHWDLNlOgN2lHhFpMrvzdUoTDMGyDmNT4rktzZ+ozC/rzQBoH7Olx7V6KC+ssUrPgD9Ft2MVM2IY/UVD75WPMcTSdGsabAeu/qsP/AGf35fbHgD//AJXStPn0bv7L0DTUXSSSPI1Lyfiu7AriStNi+EAGMDW4UzFJJE5r4XWcO42PvUdT0zonAgJ6YpXszMs5vPvHmtp7RI+EeHVzrV1PB0rtMzm9G4/9TdD6hLHhuliYegnmhJ0aZS18d+4uGoHjZMiYWwZXOI01za29e5OKGrph1WVryB2o36scO5cs8EJ7aNYZ5w6ZEVzZKaSSCeN0csZIc07gqMmmGW+6tXFtNHUYY2ugka/oLMcRvkPZv/SdPIjuVBnqASRfVp2Xk5cXpyo9TFk9SNilVLcEaNA5hWPA+GWyRxy4q2dheA5sQFrg66n6KoQF9RVxRNbmc+RrcvmQF6PqKSIxiN7WnK0C1lr48It20ZeVllBJJlLhoqWhja2hZDTM52jsT67pKorKuPN0cgcP5yHD3EKx1lBEAchcz+k2HuVcxRjI3FjOu7yXowaPP7I7EMShqIw3EsLwmsA5SUbCffZMv+MMWpKwGiELIzYCHJ1GtGlh3aLlVTveSTumLqLJdxGq6Ixj9CaNQ4N41osYkFFUgUtZ+VpPVf5FXILzxRwvbWNmjJa6M3aRyPetu4SxQYrg8Uzj98zqS+feuTycCh7o9CiyXdo0rwP7csQ/evtj4gnjdcfazE0/0gN+i93Y1VMosKqqt5s2GJzyfIXXznqqx1dj9dichJMk0ktzzLnEj5rPFqDYP9hWrYJZhE3QCzL+W6jp29PUhjdLnTwCfR/hvk5kWB8T/i6ayfdskm5u6jPqpKGz5WCZ7msaWXsdxbxTqOSNzL9Gy4800is1jpLbDKPM/wCErS1b4wG2YGbXyoAEsuthEz/tTcCpL+o1wF+QsE7kqJ5AS1xuP0tTeSOpkIJEhv8AqNkxB6umlNAZHlmaPrWzXJCZXzU5PNpuPIpSWoMR+zRhpc7qveNQPAJCmHXdGT2gW6oQMOOtBr+Q6eqMTmp2n9JLT80SmOaTLftiyPGDkkYebb+oTAO454I38x1SlmPILJBz+YSFIS6OWPfTMPRKMuYCP0uB9CgB2CGz2v1X/VO6OV2V0V9W9YfVRxcehY79Jyp02TLPHKNnAE/VFhRYsAxSehrYqmlmMMzHZo3jkV6V9nHF0HE2Eh78sddCA2eMd/6h4FeU2HKZIwdB1grJwhxLWYFicGIUrzcdV7b6OHMHzUZcayr+lY5uDPWoeLFBrgs6wbj+lxSmD6dpDh22E6gqTbxUwNu5jguP0J/Rv6sSw1Mn3xQVVl4op3vJyv8AcgqWGf0L1Y/Z40n0LG/yhdHXqAO82RZT/ENHkFyF1pi7uuV1GAu3r1V+Wa59P/CEIzT5iOeYokDsrZHW2bb3o0NxFLJblb3oAEQvNmOuuY/NciGaUeJuV1n4bztpl9//AIXIdM7+5uiYBWuz1AJ2uXHyGq5CM0wJ77lcZo15Ghtl967CSWvDe1bdABQ8OqQ4i+uZFLLAPcbkk38Cl6djehkYB1rXvzNkQXcC3c2uPMIAD7vpg7cxmx8kkevF4tNvQpWmILyw9l4tdEjFpCx2mbqnw/0pAGY3pKZzTuw5h9VxrQYnNvq3rD6o0LjHICRYah31QI6Gax1AOviEAFjGaN7O7rBCMZonNtq05h5c/ouC8c410B+CO0CKexNm7HyKALb7FJxS+1fhp7yQP3gxv/cC36r1iKLoqh4y26x+a8dcJ1H2DibC62xL6WtikFueV4K9wtbDVATwuDmSAPBHiLrt8d+0zk6ZFmEWFwjxQkdaPfu5FSDqbwSfRljvBW9AnZGn7O6csnjHk4J9T4bh8sdhE0HkQiYpQmrgzwuyTN2Pf5qDpsTqKOcwzhzXNPWadx/cI42rQ7J3iCggpOFcQfAMhyMvryztWXVElibNaD3rUMSrG13CmJwxXkkdT5mtGpNiDp7lnHDOD1fEOOsoacFjQc08ltI2g6nz5DxXm+VCTmj0PEmlBtlt9kXDzquu/fdXEegp3EQh2z5O8eDfn5LV6iWwGqJh1FTUNBDR0kYjhhYGsaO5KPizEXVwioqjly5HklZHVLnFhcb35KHlpcziSN1OVY62UckkyHmV0LRnZAS0N+SjMQpi0ZQOudArZVWY02FymuHYcZ6gzyC55eC1i62yXIrkeG9BBt1ual+AsQNBjYpJHWiqerryPJTVXQNItZVDimGXDAyujBDonhwI8E7WROL+RdE7+0NjgwT2V4xMHhsksJhZrzdovCcByxtj5u6zvovRX7XHFbMRwXBMPgkvFUNFTIAfBecsPaZpwToHHXwC55RcIKLHF22yRcSKdkY37R9dvh80higyiOEf8tt3eZ3Tqn+9qw52jG9Y+AGwTWX7yVz3agEvP9lgaDJ3VIj2tqfMolU7oiyFp1vmd9EtAzNNmcbjVzkzIM1bmJsHG58v/CBDyGWpDgx73ajMDewI70wxCpeOpCT1t5D9E+0qpOhJAa/TbshR9bEWtYLh2W7bjY2ToDpAGoFho5CYmOoLvEOQOsMR/kt7ii1OrY3d7be5MQYHJUOsdnXCetaG1AGli74H/wApjHq9rv1MF/MaJ/UC3RuA3YEwQlRDLVtYdiS0peCM/ex97T8Em4AVecaDMHD11TpgH28tvuSPepGIREmCVvdYo7XH7OzwcQhDcdMD+gpMH7m/8w+SLAkg8Zon37TbFLUr8vSwk6jUeYTE5vskT+4kJRkg+2t0te1/UJ2FFgwbEZqSqjqIJCwnQ2PNaXgWNRYrS62ZMzR7brGaWawfGeTrp/iVfLR4Q+qp5HNkfbKWmxDrq7sho2M3JQVL4a43p5sIidW3M46rj32QSsXFmLzG9VpyKJF2JHeAC7I6873chdFZpTX5lyyNRRmkR8XfJLHSnaP1G6bg9Rjedr/FOZRZzWfpaExAcLQNG1yXfRDVtLoB1j8l2o0dlv2QG+5CruwMj/S0XTAbPv0bRtmJP0XGHo6lrXHttujPbedsY1IAakcSOWpD27Mdb02SEO4rxSgkHQ6oStMUxtrY3CDjmYx/ePijydeFj+beq76JjEXgNl6p0OrV2pALg+2jhfT4oPF4g7mw29Cut68Tm826jy5pAFl1s79Q18xv/vijSDPCyQnUdVyKzrRubzHWH++XyRoOsHRHZw080wCS2MbXcx1T9P8AfBc3Y1x1tog0E3aRo64B8R/vxQgGYFnfsgCSw+QslhqAdWPaT5tII+HyXtjhaqY6iiy2DXNBHrqvEOHkuJiOzxYX7+S9j+zl5q+FsKqh/wAyjicfPIF1+PuLMp9ovLA1zQk54QRsuU+ZoCcE3GqqxDJjS12qaYrhUFcwOsGyt7LhupNzLpF+ZuyE2h2UuT7VhVWC1zopGm4I2K1LhjCxT4cypnhjbV1TRJO5rACTbQHyCrdDRRYtjNNTSxhzWO6R3kNVoZAsQBryCz8idJJFR2INiAGiJMAyJzuacbDXdNa4/c27yueO2UyPLbuuhJYNSjW2FykpusbBbohsadGZ5Q0DRTFPA2GIABJ0NOGjMQnEzrNKU5W6QL7G0li6yqPtIljjwro3fnNla2HM8lZ37XKnrRQA7NJK38eNzSM5ypWeY/bfiUVVi9FTQTOkbDBkudLWP+hVPDxkhzW1f1fTn/vmn/tJm+2cb1EUZuIQ2EeYFz8SU0p29K5rGDSwa2/csM7ubNYdDxg6Okc46GU2HkE2m6sNv1n4D/PyS1U4PkbGzYWY1N5yJJ8rDoLNauc0EXB0dM4jeQ29AmbLNY5/N5yjy5/RPK03lyN1DRlaEyqDZ+RuuQWHiefxTEK056OOWW+p6jfqkogx0UvSNzM5DxKNUnKGQg9kXd5lI1B6NjI7akZnev8AhCBnXRkU2ZpLmscdbbX70jL1qYfyuI96dwy9DStaP+abu8giz038K6WLsu1Le63PyTEIUtsrPBxHv1UlUAfZ4jc6XCjqIZopPAtP0+qk9XUXiH/RDBBHAFzDfeMH3afROCMuIg95BSdgI4z4EfFKz/8AvYraaNPyUspHMljKf5HXTJ5LIHAa9cfVSBH3cp/lPzUdLpF5u+iQD2N4FE1vIvJRb/xjNf0pNziKSIA63JXc38U2/h9EAL2LZpvVM8bxA/Y6aiYQXOnDiPAapy6T8d3KxVWjqHuxIVkgPQ5iwHl4ppiZe4sPo62Jk93McWgODXW1QTSJ3RxtDXdUi7deSCqwKoTcyHz+aO82pWAbG5KRB6rvMJWXURN/l+qgYdgvUMb3WCWac9VmtpmufIJOn/He/uBKNABleT3WHqmIWiaZZmjvNyUWa0lSddM3wStLdrJJNOq2w8ykLlrHu7hYeun90xCVOc1Q6Q/lu4oj23a9x5NJ9UaLqwvP6iGo0otBa3ad8AgAmHP6SmLHHrN+n+E6pzfPGW9saeBTGlvBUgnaS5A8k9IMchsdjcIQBI7B2Vxtfqn/AHzRIjkmFxsbFLVLRmzN7LxcJOQZrSfq0PmgZx4MUvfY6Lkgyvuw6DVvklJOvGHndvVKT7UYI3abeh/z80CBUjUPadD1m+CISWyBw59YJVv3lO9uxZ1h5c0RtjHqCch7+R/z80AOoRaZrxo12oXr32HzfaPZ7gz73tAWHza4j6LyHRPJZoGksuQCL6HQr1L+zjV9JwFTxE/hVErP/tf6rr8Xtoyy9JmuRt02Ry1CLUJZkLnmwC0dEpjYkbJGfRpNlLOo42sv+ZRmJObFG7RCabHsf8DU46WrrCO6Np+J+is4kYGyg9q7de4d/korhGLocBhLhZ0t5D6n+1lJTNbmDrajmuPK+U2ax0jtRJcsuLOAs7x7imdUcwaPFKPcbknUpKXZpTjGiWxF+gQgizOuV22Yp3E0NaqlKkJbDABrU0q38k4ldYJhO7M5KC3Y2dh5lZH7U6tv75lzHqxMufAbla2DlicfBedvbZiZhpcbqGmzshiZ/U6zR812+NpuX0YZd0jzpU1LqzEquud2qiV7h5E3P9lJ4eMkD59iOqzzUTStzPAYLgdVvipmUiMMgadI97czzXnzds6o6OHqxvktys3zPP3JGI9G10pHZ7PmlKnqhsf6N/6jv/b0SNS7K1sX6Rd3mVJQg05c02+QX8zyTKj672zvFoxcnXmOSd1PVY2O2vad5/8AhNpGfZ4xIw9d+pbyI8UCAwdJNmceqSXO8tyiPvPNcjVzvgjREGB7owbntDm0eC6zqwSS31PVZ67oEElcJZupt2WhOpCWUr4wb5h0bfHvPzTGkOWU32aNPPkndQQJ4YtfuwHHzP8AhMAmGM1kYRqWH+/0T+IE08ot3H4pKhYG1duVyE5pxdkgsb5PqkxoBbenjI3BcPku1P8A7yLno3f0XWs/h9T+Y/IItVpWRj+lIYpHb7NNpy+qjZfw2D+YlSVPY0k1je4+qiqi4LL9xPxSGOJwBDEAfyoaCs/6gEWaxdG3uACQEmWpL73AcShCEsarPs9LM1mr33A8yUngtKRhhjyh4eCS08j3qLqHmtxBouejYdSO9WPBHFlQGu20It8UxfJIYRUQmgjbIwEt6o8kEykZ9nnljabAPJAQSsqiuEmzv6kvJ+LGO5o+Sbk6H+pLvdeZ2uzfokIUgs2CR2utgutNo269ok+5F2p28sziUY9tjLbNH91SEPHHJSMbsXm6Qn0gaO8k/QfVK1ds4YPygBIzjNMIwdrNTAK7qxxN8MxHmu1I6wZ+kAevNGa0Pqj+kH4D/wALsV31ALtdcxQIaYkDG5hbvFb/ACnjXCSBr+Y09Nx9UhIOke5zhpcuKTwmQkOgedR1fQ6j4oGPW3kpyy+rOsPJJsGZrmGx0zDzH+EaIhkrSRsbEeC5IDFMbW6p0QI5CbktOzxb1SbNH2doD1SjyNAf1eydWrlR1iJB+bfz5oA5Gejl6217OHzXBaOUsJ02PkVx/WyvPPQ+Y/0I013MY/TTqlACtC8xzDNrY2cvR/7NE3/o2I0YN+hqw8eTmD/+V5vi7TX94sfMf6Fv/wCyzP0mJ4pTE7wRvt/S4j5OXT40qmZ5FcT0VQscQL7KWhDQ3RMqcBrRZOWutsqm7Yoqg050KhsVaJIywi5OgUpK8EaqPLelxCnj5GQX+acNAy10jBFTRRDZjA23kEKh2tl0FIzOu9csVbLbCk31Scx1a0dyMDog5t5fIBaEnYGcylnGyKNAiudooe2X0J1DrBM3auS0zrpv+ZaxVENnK6To6KR3cF5K9vmJ/wACYA7rVNWT6NufqF6m4on6DCJnX2YV4u9tFaajiCmpWm/RRFxHi939gF0J8cMn9mfc0isYG1rS6d2zBp58lIR9oyu1DRm15nl8U0YGxRRwN/KLv8SU5kOWFsexPWd9B7tfVeedKCM1c57jo0Zj4nkmws+Qufq0dZycVDslO1nN/Wd9E2k6kLWk6v6x8ht/dACbQZZg153N3FNqlxnqDbmbNCdH7qlc8nrSGw8k07Eb5b2PZb5n/HzQAk5xdJljcW2GVpG/+3S1a49Lks1uUXIbtcpGlAa8ynsxjN68kGEyvLnf1O8k0IUp4wHNa82A6zj/AL4IAh875T+ezgPC2yFQ/wDhiXaPmdl9NylWsGSIj9FvcShgP4gBVtPe5pSsNry/0EIrGjpYXX3a0ox0fMP5XfNSUdH/ALUf1H5BJ1n/AL5o7iPklGa07R3u/skqzWscR+W/ySGHpD/By99h81GVX4wA5NAUjQHNRy33sExqG3rbEcwEAdcf4ryPyUViNV0FNI4doiwHiVIB330j+QuVBOy1mK9CTZjRoeWZAg9A0Q0Ae/R+YOup2kfYxytOzrFRdbTvbRSWGgAIsjYRMXUZBPWDgiwoslZH0kokaO00FBHoHh9KzNuLhBIZS3kdbuzJT/mPPIgJvmzBx7wClgTkPkEhDmTsxMB5fMo9PZ1cL7Zr+5Ju/wDcRg8g1dozZ0jjuGG3qrActcHzmQ7Alx9ESHtukP5Wk+qLGfuXW52aPn9EL5aUm2r329AmSHh6sL3X36v++5GiFoZZT3ZR6ohNoWCwubu+n0R5hkp4mX1N3n6IATAHQvPfZo+ZTJoMNSJb2a45Cnz7iNjfDN7/APCa4lH/AArGAm/a/shgPn2dZ9r5hr580eQ54WyX67eq76JtQS9NS2/NbNby3/3wTiA9Yxk2Dxb15IAJq6Em+rDr5H/PzXIwHRvZzHWC6w5JLO2N2uSbSYpbOGx1CAOMAyuYT4j0/wALsN3B8RO4uPMLsrSyXTbcIj+pJmbt2moAUo9XGO2+3n/ui2f9l2s6Hj59MTYVNDI23i0tcPgCsZcAJQ9psHdYHuWiexCt+w+03Ap72ZPUdE7/AK2lpHvIWuJ+5Ey6PZkJuAl2prTO6o704BNlu0QFlO6Qw4ZsahH6Q53w/wApaTYpLBhfGHn9MXzIR8MCyZtEg7tLt7EoDU3WCVFHLJQiziSi2BcEJD1j5oY0dvdJvOiMTZJPKaQmxCUpMbo0m6TLrLRElZ9o1T0OBzAHUtsvFXFFUK7jDEKw9aKKXI3xyiw+S9be2XEBSYBPK42EbHPPoLrxwxznPLXG5JL3nvcdVeZ1jjEWNXJsd0jekkvJt2n+ScMb08/XO5zO8AEixvRwho7T9T5cv7+5L3EdITcB8hsPJcRuN5CJp9dATv3BIS3mmsBbMfcOQ9yVPVjJBsX6DyG/9kRhMcL5joT1WoARrXh0lmatYMrU2q9HCMbR6Hz5peDZ0p2Zt58v98Eg1gM3WPVHWcUxBJwI4mRc3dd30C5GCGAfrPwH+fkiuzTS3G7jolWPMccklrhosz5BAHKkiSRoadIzl9eacwC8Md+TiPkUzpYz0Ug3IIN0/oz1LHk8fEFICQA6kDtNrfFcm0kmsCeq61vNHOkUHqPiiz2PTHwPzSKBEB9njt+v+yJUAmondroHI8A+5hHe7+yJoX1FjyPzSGJ4cfuJQebgEhNYVjnEaAkpfD9rX7TyU1nItM+/h7ygCNrZ+gpZZD2iLDxKZ4PCWvzv7bnXJSVdIKiuipwTkaczvNSVTBJT1LXM7OmyCR81uegljcL2aVB0+aJzhyLgrDSOEtNN35SoadmUnT8/0QMncOuaYWPNBI4W8tpALcygpGVaLsgfypyCch9EEECHDj9/5D6IQH7iY+DR8UEFSBh9qdlv1H6I8+kUI/lJQQVMQJe2G8g0D4JStH3+Tk1oA9yCCBBZx98Ryvb0SeJAdK8choEEEAJYcctbK0bMeLBPJOpIQ3SxNvRBBCAUrGgTOsLXAJSFQdGO5lov8kEECZ2TWGNx3uQi2BjBOpBIHwQQQNdizetTa/lforFwHI6PiHC5GmzmV1O9vgekaEEFpj/ZCl0e5KY6uHinbdkEF1yMYnJuyk+H9cQqjzDWj4lBBR/qyvkmgjN7kEFiyjjSc647tIIIA4d0nIdEEFSJY3ekJDoUEFSAxT9pGeSPhSqyncBp8i4XXmCg+8ewON87hf1KCCfk/H/AxfI/cS6QuO90riWkhaNmCwQQXIbLobVWklhs0Bo8rX+qTrSQyNg2yX9UEExCE3VhjA2cST8lyRoFBI4blwHoggkAxpiWmRw3AsPU2TqfUsZs0xknxNwgggDtOAGyW5tS9Fs/zafigggCVePuYP6j80Sbs1Hh/dBBSUdiAtT6fm+qTjAtOfL5oIIARpBaVv8ASSo+vcW0UhB5oIIGV/CwHPdK7Vzna3VoqGhzY7jcNQQTEgmE6smB2ylMKvb/AKyggkDHFKSIG6oIIJDP/9k=" alt="Zachary Springborn">
+      <div>
+        <div class="broker-name">Zachary Springborn</div>
+        <div class="broker-title">Licensed Real Estate Broker &middot; JPAR&reg; Modern Real Estate &middot; CREC Lic. #100103789</div>
+        <div class="broker-contact"><a href="tel:9708894925">970-889-4925</a> &middot; <a href="mailto:zacharyspringborn@jpar.net">zacharyspringborn@jpar.net</a> &middot; <a href="https://zacharyspringborn.jpar.com" target="_blank" rel="noopener">zacharyspringborn.jpar.com</a></div>
+      </div>
+      <img class="footer-logo" src="data:image/jpeg;base64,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" alt="JPAR Modern Real Estate">
+    </div>
+
+    <p class="footer-note">
+      Prepared exclusively for Stacy by Zachary Springborn, Licensed Real Estate Broker, JPAR&reg; Modern Real Estate. Property data compiled from the buyer tour sheet dated July 4, 2026 (MLS #6807, #6906, #6832, #6670, #6890, and #6909 — courtesy of the respective listing brokers noted on each record above) and from the public IRES MLS listing for 4412 E Mulberry St #254 (MLS #4094310, listing courtesy of Madison &amp; Company Properties, listing agent Sarah Munoz). The full original buyer tour PDF is available here: <a href="https://cloudcma.com/pdf/29717a7c51c3d4cca85792b24d1eaa4b" target="_blank" rel="noopener">cloudcma.com/pdf/29717a7c51c3d4cca85792b24d1eaa4b</a>.
+      <br><br>
+      See the Legal &amp; Disclosures section above for the complete MLS attribution, reliability, wildfire, short-term rental, water/well/septic, IRES/REcolorado/elevateMLS, franchise, and agency disclosures that apply to this report in full. Information deemed reliable but not guaranteed. This report is informational only and is not legal, tax, financial, appraisal, survey, or investment advice. Equal Housing Opportunity.
+    </p>
+    <a class="to-top" href="#top">&uarr; Back to top</a>
+  </div>
+</footer>
+
+<script>
+  const links = document.querySelectorAll('#navlinks a');
+  const sections = Array.from(links).map(l => document.querySelector(l.getAttribute('href'))).filter(Boolean);
+  const setActive = () => {
+    let idx = 0;
+    const y = window.scrollY + 120;
+    sections.forEach((s, i) => { if (s.offsetTop <= y) idx = i; });
+    links.forEach(l => l.classList.remove('active'));
+    if (links[idx]) links[idx].classList.add('active');
+  };
+  document.addEventListener('scroll', setActive, { passive: true });
+  setActive();
+</script>
+
+</body>
+</html>
